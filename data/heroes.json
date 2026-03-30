@@ -1,0 +1,2362 @@
+[
+  {
+    "id": "ahmose",
+    "name": "Ahmose",
+    "rarity": "Légendaire",
+    "role": "Infanterie",
+    "generation": "S3",
+    "description": "Ahmose est issu d’un ancien clan de gardiens dont le devoir sacré était de protéger le Cœur de Cthugha, un Cristal Ardent actif, et d’en réguler l’utilisation. Avec l’aide de ces gardiens, la Dynastie Solaris en vint à contrôler l’énergie du Cristal Ardent. Cependant, lorsque le royaume atteignit une grande puissance, le roi trahit ses protecteurs et les bannit. Le Cristal Ardent devint dormant et le sort des gardiens resta entouré de mystère. Récemment, l’arme d’Ahmose l’a alerté de l’éveil du Cristal Ardent. En tant que l’un des derniers descendants survivants des gardiens, il a laissé son clan derrière lui et s’est lancé dans une quête de vengeance. Arrivé à destination, Ahmose est confro...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Protection de Cthugha",
+          "description": "Ahmose brandit un bouclier solide, et entre en statut Invincible (incapable de se déplacer et de lancer des compétences, mais immunisé contre les effets de contrôle), et réduisant les dégâts reçus de 70% pour les Troupes alliées proches durant 2s."
+        },
+        {
+          "name": "Couteau de l'Aube",
+          "description": "Ahmose transperce les ennemis à l’avant d’une lance acérée, infligeant Attaque*98%. de dégâts tout en réduisant la défense ennemie ainsi qu’en infligeant 20 % de dégâts bonus pendant les 2s qui suivent."
+        },
+        {
+          "name": "Bénédiction Ancestrale",
+          "description": "L’énergie du Cristal Ardent, semblable à une bénédiction des ancêtres, soigne les blessures d’Ahmose. Après avoir lancé la « Protection de Cthugha », Ahmose récupère Attaque*42%. de Santé pendant 5s."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Formation Vipère",
+          "description": "Ahmose fait revivre l'art perdu des anciens gardiens. Son infanterie met l'attaque en pause une fois toutes les quatre attaques, réduisant les dégâts reçus par les Lanciers et Tireurs de 30%. et par l'Infanterie de 70%. pendant 2 tour."
+        },
+        {
+          "name": "Prière de la Flamme",
+          "description": "Ahmose utilise l’Énergie du Cristal Ardent pour booster la combativité des Infanteries alliées, leur permettant d’infliger 100%. de dégâts bonus."
+        },
+        {
+          "name": "Lame de Lumière",
+          "description": "Ahmose infuse les armes de l'infanterie alliée avec l'essence des Cristaux Ardents, augmentant les dégâts infligés par attaque de son Infanterie de 60%. et les dégâts reçus par la cible de 25%.pendant 1 tour."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/ahmose-2/"
+  },
+  {
+    "id": "alonso",
+    "name": "Alonso",
+    "rarity": "Légendaire",
+    "role": "Tireur",
+    "generation": "S2",
+    "description": "Les légendes d'Alonso « le chasseur de baleines » se sont répandues dans le monde entier. Il est décrit comme un homme robuste, bien bâti et peu loquace. Il emporte toujours son filet et son harpon partout où il va. Ce chasseur de baleines voyage d'une ville côtière à une autre à la recherche de bonne bière et de renseignements sur un certain monstre marin. Selon les récits, le monstre qu'Alonso recherche est le même que celui qui a massacré tout son équipage il y a 30 ans. Il veut régler ses comptes avec le « Léviathan » mythique qui a emporté son équipage, ses amis et sa famille... L’apparence du « Léviathan » devient de plus en plus étrange à chaque fois qu’il est mentionné dans une taver...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Piège à Filet",
+          "description": "Alonso lance un filet sur la zone ciblée, infligeant Attaque*280% de Dégâts de Zone d’Effet tout en immobilisant les ennemis pendant 1,5s."
+        },
+        {
+          "name": "Force de la Marée",
+          "description": "Alonso tire un harpon avec la force d’un tsunami sur une cible, infligeant Attaque*70% de Dégâts de Zone d’effet."
+        },
+        {
+          "name": "Coup de Harpon",
+          "description": "Le lourd harpon d’Alonso peut faire de gros dégâts, étourdissant les cibles pendant 0.5s après 5 coups."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Charge",
+          "description": "Alonso attaque tel les vagues, avec 40% de chances d'augmenter la létalité pour toutes les troupes de 50%."
+        },
+        {
+          "name": "Force de Fer",
+          "description": "Alonso sait comment rallier les troupes, octroyant 20 % de chances de réduire les dégâts infligés par l’ennemi de 50% pendant 2 tours."
+        },
+        {
+          "name": "Harpon Empoisonné",
+          "description": "Alonso adore imprégner les armes de poison, octroyant à tes Troupes 50 % de chances d’infliger +50% de dégâts en plus."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/7526/"
+  },
+  {
+    "id": "bahiti",
+    "name": "Bahiti",
+    "rarity": "Épique",
+    "role": "Tireur",
+    "generation": "S0",
+    "description": "Bahiti et sa calèche tirée par un mammouth sont devenus l'un des symboles les plus célèbres de l'Alliance de l'Aube. Il voyage sur la glace et la neige, de Ville en Ville et encourage les survivants à créer leurs propres abris. Son arrivée est souvent synonyme de médicaments, de ressources et d'espoir de la part de l'Alliance de l'Aube Bahiti a passé une grande partie de sa vie dans la terre désolée inhospitalière et il est idéal pour le rôle d’émissaire. Le combat contre Phaéton lui a permis d'affiner son habileté au tir et ses qualités de dirigeant. Bahiti a rencontré plein d'autres survivants compétents dans le cadre de son travail. L'exploratrice Cloris et le soldat Sergueï sont deux de ...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Tir de Précision",
+          "description": "Bahiti vise les points faibles des ennemis avec une précision dévastatrice, infligeant Attaque*560% de dégâts. Tir Rapide Bahiti gagne +30% de Vitesse d'Attaque grâce à son expérience en matière de survie dans la nature. Vision de l'éclaireur Bahiti inflige 30% de dégâts supplémentaires."
+        },
+        {
+          "name": "Tir Rapide",
+          "description": "Bahiti gagne +30% de Vitesse d'Attaque grâce à son expérience en matière de survie dans la nature."
+        },
+        {
+          "name": "Vision de l'éclaireur",
+          "description": "Bahiti inflige 30% de dégâts supplémentaires."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Sixième Sens",
+          "description": "Bahiti sent les dangers arriver, réduisant les dégâts reçus de 20% pour toutes les troupes. Fluorescence L'instinct de Bahiti donne à l'attaque de toutes les troupes 50% de chances d'augmenter les dégâts infligés de 50%."
+        },
+        {
+          "name": "Fluorescence",
+          "description": "L'instinct de Bahiti donne à l'attaque de toutes les troupes 50% de chances d'augmenter les dégâts infligés de 50%."
+        },
+        {
+          "name": "Conseils de Greg",
+          "description": "Loading ... TÉLÉCHARGER LE JEU NOS MÉDIAS CONTRIBUTEURS flodu Edited 2 times David Edited 1 times Lux Edited 1 times"
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/bahiti-2/"
+  },
+  {
+    "id": "blanchette",
+    "name": "Blanchette",
+    "rarity": "Légendaire",
+    "role": "Tireur",
+    "generation": "S8",
+    "description": "Blanchette semble être une fille douce et innocente jusqu’à ce qu’on se retrouve face à son fusil à triple canon, ou que l’on voit l’efficacité avec laquelle elle élimine les hommes et les bêtes à distance. En tant que tireuse ou tacticienne, Blanchette est probablement la deuxième ou troisième personne la plus dangereuse qu’on puisse rencontrer dans la nature. Elle maîtrise les armes à feu et n’a pas peur de frapper la première. Il n’y a qu’une seule raison de penser le contraire : Blanchette s’occupe d’un grand groupe d’orphelins recueillis par son défunt père, fondateur de l’orphelinat. Ce n’est qu’en leur présence que sa froideur laisse place à la chaleur et au rire. Blanchette ne se sen...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Triple Tromblon",
+          "description": "Le mousquet modifié de Blanchette touche instantanément 3 cibles, leur infligeant Attaque*200/220/240/260/280% de dégâts tout en bloquant également leurs soins pendant 5 s."
+        },
+        {
+          "name": "Tir Dispersé",
+          "description": "Blanchette tire un coup de tromblon cristallin, infligeant Attaque*100/110/120/130/140% de dégâts de Zone d’Effet aux cibles dans la zone."
+        },
+        {
+          "name": "Poursuite Écarlate",
+          "description": "Blanchette la chasseuse élimine toujours sa cible, ce qui augmente ses dégâts de 10/20/30/40/50% max à mesure que la Santé de la cible diminue."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Arsenal",
+          "description": "Blanchette veille à ce que ses forces soient aussi bien équipées qu’elle, ce qui augmente la Létalité des Troupes de 5/10/15/20/25%."
+        },
+        {
+          "name": "Chasse Sanglante",
+          "description": "Les Tireurs de Blanchette tirent une lame cristalline toutes les 3 manches, ce qui inflige 15/30/45/60/75% de dégâts bonus aux cibles."
+        },
+        {
+          "name": "Sniper Rouge",
+          "description": "Grâce à l’expertise de Blanchette en matière de tir de commandement, ses Tireurs infligent 8/16/24/32/40% de dégâts bonus aux Lanciers ennemis et 4/8/12/16/20% de dégâts bonus aux Tireurs ennemis tous les 2 coups."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/blanchette-2/"
+  },
+  {
+    "id": "bradley",
+    "name": "Bradley",
+    "rarity": "Légendaire",
+    "role": "Tireur",
+    "generation": "S6",
+    "description": "Bradley est un guerrier modèle, un vétéran compétent et un stratège militaire formé par l’une des meilleures académies militaires de l’histoire du vieux monde. Malgré ce qui s’est passé par la suite, il est aussi l’un des meilleurs guerriers des Aigles et ne tolérera pas que l’on dise le contraire. Soldat loyal, Bradley a mérité ses galons en travaillant principalement dans l’artillerie, sa compréhension des techniques de siège étant, à notre époque, d’une utilité inestimable. Un esprit calculateur et des éclairs de génie occasionnels sont les principales raisons pour lesquelles Bradley a conservé sa position en tant que membre de la compagnie de mercenaires de Gina et, à un moment donné, br...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Destructeur",
+          "description": "Bradley amorce son artillerie avec un obus extrêmement puissant, infligeant Attaque*300/330/360/390/420% de Dégâts de Zone d’Effet."
+        },
+        {
+          "name": "Obus Incendiaire",
+          "description": "Bradley tire un obus incendiaire spécial, qui inflige Attaque*60/66/72/78/84% de Dégâts de Zone d’Effet. Le cratère enflammé créé par ce tir inflige également aux ennemis Attaque*15/16.5/18/19.5/21% de dégâts toutes les 0,5s pendant 2s."
+        },
+        {
+          "name": "Audace",
+          "description": "Les chances de mourir ne font que motiver un guerrier chevronné comme Bradley, qui augmente son Attaque de 8/12/16/20/24%."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Force du Vétéran",
+          "description": "L’expérience de Bradley au combat lui permet de détruire efficacement ses ennemis, ce qui augmente l’Attaque de toutes les troupes de 5/10/15/20/25%."
+        },
+        {
+          "name": "Tir de Puissance",
+          "description": "Bradley utilise son expertise en artillerie suppressive contre les ennemis en première ligne, augmentant les Dégâts Infligés aux Lanciers de 6/12/18/24/30% et à l'Infanterie de 5/10/15/20/25% par toutes les troupes."
+        },
+        {
+          "name": "Assistance Tactique",
+          "description": "Bradley va profiter de tous les avantages contre un ennemi assiégé, augmentant les Dégâts Infligés de 6/12/18/24/30% pour toutes les troupes pendant 2 tours tous les 4 tours."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/bradley-2/"
+  },
+  {
+    "id": "cara",
+    "name": "Cara",
+    "rarity": "Légendaire",
+    "role": "Tireur",
+    "generation": "",
+    "description": "Avec Cara du Service Postal d'Oestermore, le courrier finit toujours par arriver. On peut apercevoir la fille aux cheveux roux survoler les villes d'Oestermore, de jour comme de nuit, grâce à son balai volant qui lui permet de livrer lettres et sourires bien nécessaires aux survivants qui attendent leur courrier avec inquiétude. Les enfants peuvent lui courir après dans la rue pour lui demander de réaliser un tour de magie, mais la seule magie qui existe ici, c'est le charme et le talent. En ces temps troublés, les meilleurs postiers s'arment d'une puissance de feu considérable. La vie, même pour les citadins privilégiés, n'est pas des plus simples. Les bandits et les prédateurs sauvages son...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Explosion Arcanique",
+          "description": "Cara tire un puissant boulet de canon sur les ennemis. Inflige Attaque*200%/220%/240%/260%/280% de dégâts de Zone."
+        },
+        {
+          "name": "Brume Obscure",
+          "description": "Cara tire une rafale de vapeur qui libère un gaz semblable à de la brume pour troubler la vision de l'ennemi. Réduit la précision de celui-ci de 7%/9%/11%/13%/15%. Le gaz brûle les cibles en continu. Inflige Attaque*7%/9%/11%/13%/15% de dégâts toutes les 0,5s pendant 2s."
+        },
+        {
+          "name": "Vraie Amitié",
+          "description": "La mort d'un Héros allié nourrit la rage et la puissance de Cara. Augmente son Attaque de 3%/6%/9%/12%/15% jusqu'à la fin du combat."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Enfumage",
+          "description": "Cara lance des grenades fumigènes depuis le ciel, ce qui gêne les attaques ennemies et réduit leur Létalité de 4%/8%/12%/16%/20%."
+        },
+        {
+          "name": "Animal Méca",
+          "description": "Les Animaux Mécas fabriqués par les artisans d'Oestermore unissent leurs forces à celles des guerriers. Augmente les dégâts d'attaque normale de 10%/15%/20%/25%/30% pour les troupes."
+        },
+        {
+          "name": "Colère de la Sorcière",
+          "description": "Grâce au balai volant de Cara, elle contourne sans effort l'Infanterie ennemie au front. Ses Tireurs infligent 8%/16%/24%/32%/40% de dégâts bonus aux Lanciers adverses et 4%/8%/12%/16%/20% de dégâts bonus aux Tireurs adverses toutes les deux attaques."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/cara-2/"
+  },
+  {
+    "id": "charlie",
+    "name": "Charlie",
+    "rarity": "Rare",
+    "role": "Lancier",
+    "generation": "S0",
+    "description": "\"Qu'as-tu dit ? Parle plus fort !\" Les habitant se sont habitués à la voix tonitruante de Charlie. Charlie a eu une longue carrière de démineur. Beaucoup de gens l'associent à son travail dangereux et gardent donc leur distance avec lui. Cependant, il suffit de lui parler pour voir que cet homme a le cœur sur la main. De plus, s'il crie constamment, c'est parce que son ouïe s'est affaiblie à force de travailler autant avec les explosifs. Les connaissances de Charlie en matière d'explosifs sont inestimables pour le processus d'extraction du charbon. Malgré son apparence négligée, il est très attentif aux détails. C'est ce qui l'a aidé à rester en sécurité dans un métier aussi dangereux Charli...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Charge de Shrapnel",
+          "description": "Charlie lance un explosif artisanal qui inflige Attaque*196% de Dégâts de Zone d'Effet à la cible et aux ennemis proches. Grenadier Les grenades de Charlie ont 20% de chances d'étourdir les cibles pendant 1.5s."
+        },
+        {
+          "name": "Grenadier",
+          "description": "Les grenades de Charlie ont 20% de chances d'étourdir les cibles pendant 1.5s."
+        },
+        {
+          "name": "Expert en Démolition",
+          "description": "L'expérience de Charlie en matiére de démolition a augmenté la Production de la Mine de Charbon de la Ville de 25% Excavateur de Charbon Charlie est un vétéran en matière d'extraction du charbon. +25% pour la Vitesse de Collecte du Charbon sur la carte."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Excavateur de Charbon",
+          "description": "Charlie est un vétéran en matière d'extraction du charbon. +25% pour la Vitesse de Collecte du Charbon sur la carte."
+        },
+        {
+          "name": "Conseils de Greg",
+          "description": "Loading ... TÉLÉCHARGER LE JEU NOS MÉDIAS CONTRIBUTEURS flodu Edited 3 times Lux Edited 1 times"
+        },
+        {
+          "name": "CONTRIBUTEURS",
+          "description": "flodu Edited 3 times Lux Edited 1 times"
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/charlie-2/"
+  },
+  {
+    "id": "cloris",
+    "name": "Cloris",
+    "rarity": "Rare",
+    "role": "Tireur",
+    "generation": "S0",
+    "description": "Cloris est une légende parmi les survivants. Pour elle, le manque de ressources n'est jamais un problème. Ses collègues attestent qu'elle peut toujours trouver quelque chose de comestible dans la nature. Cloris parcourt seule les étendues hostiles depuis plusieurs années. Son expérience fait d'elle l'une des plus habiles chasseuses. On dit qu'elle a une ouïe tellement fine, qu'elle peut détecter la présence d'un animal à proximité à l'aide du moindre sifflement du vent. Ses flèches ne manquent jamais une cible en mouvement. Cloris n'a fait aucun commentaire sur ces histoires. \"Un bon chasseur se fie à son intuition et à un peu de chance, pas uniquement à ses yeux.\", voilà comment elle expliq...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Rafale de Flèches",
+          "description": "Cloris dait pleuvoir des flèches, infligeant Attaque* 252% de Dégâts de Zone d'Effet. Marque des Chasseurs Cloris peint une cible sur un ennemi, augmentant les dégâts infligés à ces derniers de 30% pour cette attaque."
+        },
+        {
+          "name": "Marque des Chasseurs",
+          "description": "Cloris peint une cible sur un ennemi, augmentant les dégâts infligés à ces derniers de 30% pour cette attaque."
+        },
+        {
+          "name": "Chasseur Inégalée",
+          "description": "Cloris,la meilleure chasseuse de la toundra, a augmenté à elle seule la Production de la Cabanae de Chasse de la ville de 25% Prédatrice Cloris connaît l'écosystème comme sa poche. +25% pour la Vitesse de Collecte de la Viande sur la carte."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Prédatrice",
+          "description": "Cloris connaît l'écosystème comme sa poche. +25% pour la Vitesse de Collecte de la Viande sur la carte."
+        },
+        {
+          "name": "Conseils de Greg",
+          "description": "Loading ... TÉLÉCHARGER LE JEU NOS MÉDIAS CONTRIBUTEURS flodu Edited 2 times Lux Edited 1 times"
+        },
+        {
+          "name": "CONTRIBUTEURS",
+          "description": "flodu Edited 2 times Lux Edited 1 times"
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/cloris/"
+  },
+  {
+    "id": "dominique",
+    "name": "Dominique",
+    "rarity": "Légendaire",
+    "role": "Lancier",
+    "generation": "",
+    "description": "Dominique est le plus brillant des magiciens de la toundra. Même Mia, qui est réputée pour sa maîtrise des illusions, ne peut égaler son talent incroyable et son imagination sans limites. Elle a été si impressionnée par son don extraordinaire qu'elle l'a invité à rejoindre sa caravane pour voyager ensemble à travers le territoire. De la téléportation et la télékinésie à la lévitation de la caravane, en passant par l'invocation d'élégantes dames à partir d'un tableau ou la transformation du public en portraits, ses performances créatives ont toujours du succès. Grâce à lui, la caravane fait fortune. Pourtant, les applaudissements de la foule semblent le laisser indifférent, sa seule passion r...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Boîtes Magiques",
+          "description": "Dominique invoque trois boîtes magiques autour de la cible. Elles délivrent de puissants coups qui infligent Attaque*200%/220%/240%/260%/280% de Dégâts de Zone tout en étourdissant la cible 1s."
+        },
+        {
+          "name": "Roses Brûlantes",
+          "description": "Dominique lance des roses qui se transforment en flammes. Elles infligent Attaque*100%/110%/120%/130%/140% de dégâts et brûlent la cible, infligeant ainsi Attaque*4%/6%/8%/10%/12% de dégâts toutes les 0,5s pendant 2s."
+        },
+        {
+          "name": "Double Problème",
+          "description": "Dominique utilise des illusions pour s'enfuir. Lorsque sa Santé tombe à zéro, il disparaît et réapparaît 5 secondes plus tard dans une boîte magique avec 10%/20%/30%/40%/50% de Santé. Compétence utilisable une fois par combat."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Mécanisme Mystique",
+          "description": "Dominique équipe ses troupes avec des armes fabriquées habilement à partir d'accessoires magiques, ce qui augmente les dégâts infligés de 4%/8%/12%/16%/20% pour toutes les troupes."
+        },
+        {
+          "name": "Attaque Piquante",
+          "description": "Dominique équipe ses Lanciers d'appareils secrets qui projettent des pointes empoisonnées, ce qui augmente les dégâts qu'ils infligent de 12%/24%/36%/48%/60% par attaque. Les cibles empoisonnées subissent 5%/10%/15%/20%/25% dégâts bonus pendant 1 tour."
+        },
+        {
+          "name": "Labyrinthe de Miroirs",
+          "description": "Dominique perturbe les stratégies adverses en effectuant des illusions d'optique à l'aide d'un miroir. Réduit les dégâts subis par l'Infanterie et les Tireurs de 3%/6%/9%/12%/15% tout en augmentant les dégâts qu'ils infligent de 3%/6%/9%/12%/15%."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/dominique/"
+  },
+  {
+    "id": "edith",
+    "name": "Edith",
+    "rarity": "Légendaire",
+    "role": "Infanterie",
+    "generation": "S5",
+    "description": "Il serait difficile de trouver un duo plus décalé que celui formé par la petite Édith et l’imposant M. Métal. Et pourtant, cet étrange duo a fait bien plus pour les habitants que la plupart d’entre eux et a réussi à obtenir les provisions dont ils avaient besoin à plusieurs reprises. Édith n’a pas souvenir d’un temps où l’humanoïde métallique, affectueusement nommé « M. Métal », ne faisait pas partie de sa vie. Ses origines sont un mystère : ou du moins, un mystère aussi grand que les origines de sa petite partenaire. Mais ces derniers ne sont rien comparés à l’aide cruciale apportée par M. Métal, qui est devenu indispensable dans toutes les colonies et qui est très aimé des enfants partout ...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Coup de Poing Cuirassé",
+          "description": "M. Métal déchaîne une fureur inébranlable contre les assaillants d’Édith. Il frappe les ennemis qui se trouvent dans une zone en éventail, leur inflige Attaque*100/110/120/130/140% de dégâts en les étourdissant pendant 1s, tout en augmentant sa propre Attaque de 20/40/60/80/100% pendant 2s."
+        },
+        {
+          "name": "Capsule d'évasion",
+          "description": "Quand sa Santé tombe à 0, M. Métal éjecte son noyau comme capsule de sauvetage pour Édith, faisant exploser le reste de son corps qui inflige Attaque*200/220/240/260/280% de dégâts aux ennemis proches."
+        },
+        {
+          "name": "Alerte Préventive",
+          "description": "Les renseignements d’Édith sur le terrain avertissent M. Métal des dangers potentiels, ce qui lui donne 10/20/30/40/50% de chances de réduire les Dégâts Subis de 50 %."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "équilibre Stratégique",
+          "description": "La présence colossale de M. Métal protège automatiquement les alliés à distance, réduisant les Dégâts Subis de 4/8/12/16/20% pour les Tireurs. Il opprime également l’ennemi, ce qui augmente les Dégâts Infligés par les Lanciers de 4/8/12/16/20%."
+        },
+        {
+          "name": "Cuirasse",
+          "description": "Le corps métallique de M. Métal sert de mur fortifié sur le terrain, réduisant les dégâts subis par l’Infanterie de 4/8/12/16/20%."
+        },
+        {
+          "name": "Sentinelle en Acier",
+          "description": "Le système de défense mobile d’Édith est fiable, ce qui augmente la Santé des troupes de 5/10/15/20/25%."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/edith-2/"
+  },
+  {
+    "id": "eleonore",
+    "name": "Eléonore",
+    "rarity": "Légendaire",
+    "role": "Infanterie",
+    "generation": "",
+    "description": "Reine du gel, libératrice de la nation, maire du Château Solaire, souveraine de la toundra, espoir de Solaris et princesse protectrice... Tant de mots pour décrire Eléonore III, l’actuelle souveraine de la Dynastie Solaris, dont peu de gens reconnaissent la légitimité. Après la chute de son royaume, Eléonore a vécu en exil sous la protection de ses fidèles chevaliers jusqu’à sa majorité. Aujourd’hui, elle est devenue un chevalier redoutable et un commandant d’exception. Bien que la restauration de son royaume soit son but ultime, elle doit travailler comme mercenaire pour gagner sa vie. Eléonore n’était qu’une enfant lorsque le Château Solaire s’est effondré, ne lui laissant aucun souvenir d...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Bouclier Embrasé",
+          "description": "Eléonore lève un bouclier à pointes, symbole de royauté, qui fait gagner Attaque*100/130/160/190/220% de valeur de bouclier et réfléchit 30 % des dégâts subis à l’ennemi. Le bouclier se brise au bout de 3s, infligeant 60/65/10/75/80% de dégâts aux ennemis proches."
+        },
+        {
+          "name": "Sanction Royale",
+          "description": "Eléonore frappe la cible avec force à l’aide d’un marteau lourd, infligeant Attaque*100/110/120/130/140% de dégâts à la cible tout en réduisant sa Défense de 10/15/20/25/30% pendant 2s."
+        },
+        {
+          "name": "Couronne Majestueuse",
+          "description": "Le sang noble d’Eléonore fait d’elle un esprit inflexible, réduisant les dégâts qu’elle subit de 5/7.5/10/12.5/15% tout en augmentant les dégâts qu’elle inflige de 5/7.5/10/12.5/15%."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Soleil Brûlant",
+          "description": "Eléonore inspire toutes les troupes avec son aura royale et son sens de l’honneur. Augmente leur Santé de 5/10/15/20/25%."
+        },
+        {
+          "name": "Nexus Solaris",
+          "description": "Eléonore déploie une formation équilibrée, réduisant les dégâts subis par ses Infanteries de 2/4/6/8/10% tout en augmentant les dégâts infligés par ses Tireurs de 2/4/6/8/10%."
+        },
+        {
+          "name": "Flamme Montante",
+          "description": "Eléonore terrorise ses ennemis par ses attaques féroces, ce qui augmente les dégâts infligés par les troupes de 5/10/15/20/25% tout en réduisant les dégâts qu’elles subissent de 5/10/15/20/25% toutes les 5 attaques réalisées par l’Infanterie pendant 2 tours."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/12984/"
+  },
+  {
+    "id": "elif",
+    "name": "Elif",
+    "rarity": "Légendaire",
+    "role": "Infanterie",
+    "generation": "",
+    "description": "Elif, fleur mortelle de la Toundra, s'est épanouie dans un pays lointain avant d'arriver dans ces vestiges de la civilisation. Danseuse et pratiquante d'arts martiaux, elle se veut insaisissable comme l'eau et dangereuse comme le feu pour ses ennemis. Autrement, elle essaie d'être aussi charmante que possible et, aux yeux des convois ou des Villes auxquels elle se joint souvent, elle l'est. Contrairement aux autres vagabonds, Elif utilise principalement les convois pour voyager en toute sécurité entre les Villes, où elle s'installera pendant un moment. Ses talents de danseuse et son amabilité la rendent généralement la bienvenue, et elle utilisera ce temps de manière efficace afin d'établir ...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Glissade Spectracle",
+          "description": "Elif désoriente les ennemis pendant 1s avec sa danse éblouissante. Octroie 10/15/20/25/30% de chances d'esquiver les attaques ennemies pendant 5s."
+        },
+        {
+          "name": "Danse des Lames",
+          "description": "Elif frappe de façon imprévisible avec sa lame. Inflige Attaque*100/110/120/130/140% de dégâts et désoriente la cible pendant 1s."
+        },
+        {
+          "name": "Pas Ethérés",
+          "description": "Elif désoriente ses adversaires grâce à ses mouvements de combat gracieux, augmentant ainsi ses chances d'esquiver les attaques ennemies de 7/10/13/16/20%. Son attaque normale a 7/10/13/16/20% de chance de désorienter la cible pendant 1s."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Voile Entravant",
+          "description": "Elif entrave les armes des ennemis dans son voile. Réduit l'Attaque des Troupes ennemies de 5/10/15/20/25%."
+        },
+        {
+          "name": "Formation Lacérante",
+          "description": "Elif met en place une formation inhabituelle dans la toundra. Augmente l'Attaque des Troupes de 3/6/9/12/15% et la Défense des Troupes de 2/4/6/8/10%."
+        },
+        {
+          "name": "Tapisserie Enchanteresse",
+          "description": "Lorsque son Infanterie attaque, Elif tisse une tapisserie à l'aide de ses rubans, leur créant un Bouclier dont la protection est égale à l'Attaque*6/12/18/24/30% pendant 1 tour."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/elif-2/"
+  },
+  {
+    "id": "estrella",
+    "name": "Estrella",
+    "rarity": "Légendaire",
+    "role": "Lancier",
+    "generation": "",
+    "description": "Enfant, Estrella entendait souvent les personnes âgées de sa ville raconter des histoires sur « l’ancien monde ». Contrairement à l’hiver sans fin et enneigé qu’elle connaissait, le monde de jadis était peuplé de forêts verdoyantes et de champs de blé dorés.\\nCes récits lui inspiraient des rêves saisissants dans lesquels Estrella profitait de la douceur du printemps, de la chaleur de l’été et des récoltes de l’automne ; autant de sensations qui lui étaient étrangères dans sa vie réelle autrement froide. Estrella ne trouvait jamais les bons mots pour exprimer la beauté de ses rêves, alors elle décida de les peindre dans l’espoir de partager ses visions spectaculaires avec toute sa ville. Estr...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Brûlure Écarlate",
+          "description": "Projette de la peinture rouge brûlante, infligeant Attaque*200%/220%/240%/260%/280% de dégâts de Zone d’Effet aux ennemis à portée. Les cibles touchées voient également leur Attaque réduite de 5%/10%/15%/20%/25% pendant 2s."
+        },
+        {
+          "name": "Or Fondu",
+          "description": "Asperge la cible d’une peinture jaune ambrée, infligeant Attaque*100%/110%/120%/130%/140% de dégâts tout en provoquant le statut Corrosion, qui inflige à la cible Attaque*2%/3%/4%/5%/6% de dégâts toutes les 0,5s pendant 4s."
+        },
+        {
+          "name": "Bleu Nuit",
+          "description": "Une nuance de bleu semblable à la nuit qui fait froid dans le dos. Les attaques normales aspergent les cibles de bleu, réduisant leur Vitesse d’Attaque de 10%/15%/20%/25%/30% pendant 2s."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Couleur Corrosive",
+          "description": "Projette de la peinture faite de mystérieux cristaux qui corrode l’armure de l’ennemi. Réduit la Défense des troupes ennemies de 5%/10%/15%/20%/25%."
+        },
+        {
+          "name": "Toiles de l'Aube",
+          "description": "Encourage les troupes à l’aide d’une peinture inspirante. Augmente l’Attaque des troupes alliées de 3%/6%/9%/12%/15% et leur Défense de 2%/4%/6%/8%/10%."
+        },
+        {
+          "name": "Tableau Parfait",
+          "description": "Booste le moral à l’aide d’une peinture éclatante. Réduit les dégâts subis par l’Infanterie de 5%/10%/15%/20%/25% et augmente les dégâts infligés par les Lanciers de 5%/10%/15%/20%/25%."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/estrella-2/"
+  },
+  {
+    "id": "eugene",
+    "name": "Eugène",
+    "rarity": "Rare",
+    "role": "Infanterie",
+    "generation": "S0",
+    "description": "Le bois est un matériau nécessaire à la construction des villes, mais en obtenir est un processus extrêmement long et difficile. La plupart des bûcherons ne se rendent pas dans la forêt, hache à la main, par plaisir. Eugène, si. Il adore récolter les richesses de la forêt. Eugène est extrêmement passionné par son travail. Il accepte volontiers les tâches les plus exigeantes et devient plutôt agité lorsqu'il n'est pas physiquement épuisé par son travail. On dit que son étrange tempérament a beaucoup à voir avec son passé tout aussi étrange. Eugène aborde le combat avec la même ardeur, sa grande hache terrorisant tous les ennemis qui se trouvent sur son chemin. Un homme qui travaille dur et se...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Hache Tournoyante",
+          "description": "La hache virevoltante d'Eugène inflige Attaque *110% toutes les 0.5s aux ennemis proches pendant 3s. Affûtage Mortel la hache aiguisée d'Eugène inflige 30% de dégâts en plus par seconde."
+        },
+        {
+          "name": "Affûtage Mortel",
+          "description": "la hache aiguisée d'Eugène inflige 30% de dégâts en plus par seconde."
+        },
+        {
+          "name": "Héritier de la Forêt",
+          "description": "Grâce aux connaissance approfondies d'Eugènes sur la transformation du bois, la Production de la Scierie de la Ville a augmenté de 25%. Maître Bûcheron Eugène s'entraîne sans relâche afin d'obtenir la technique parfaite d'abattage. 25% pour la Vitesse de Collecte du Bois sur la carte."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Maître Bûcheron",
+          "description": "Eugène s'entraîne sans relâche afin d'obtenir la technique parfaite d'abattage. 25% pour la Vitesse de Collecte du Bois sur la carte."
+        },
+        {
+          "name": "Conseils de Greg",
+          "description": "Loading ... TÉLÉCHARGER LE JEU NOS MÉDIAS CONTRIBUTEURS flodu Edited 2 times Lux Edited 1 times OrangeJuice Edited 1 times"
+        },
+        {
+          "name": "CONTRIBUTEURS",
+          "description": "flodu Edited 2 times Lux Edited 1 times OrangeJuice Edited 1 times"
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/eugene-2/"
+  },
+  {
+    "id": "flint",
+    "name": "Flint",
+    "rarity": "Légendaire",
+    "role": "Infanterie",
+    "generation": "S2",
+    "description": "Flint est une tête brûlée, prêt à détruire Phaéton par sa vengeance. Il est presque certain que sa croisade personnelle contre Phaéton ne se terminera que dans un bain de sang. Flint et ses disciples (dont la plupart ont souffert des mains de Phaéton) s'associent souvent à l'Alliance de l'Aube dans leur lutte contre les forces de Phaéton. Bahiti et les autres savent que Flint n’ôterait jamais la vie d'un innocent. Quant aux criminels et aux malfaiteurs ? Ils ne connaîtront pas de fin heureuse face à Flint. Flint était un officier militaire de haut rang. Lors d'une mission de reconnaissance, il a été séparé de son peloton et s'est retrouvé dans une Ville isolée, « Arcadia ». Cette Ville était...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Feu de la Vengeance",
+          "description": "L’attaque enflammée de Flint inflige Attaque*84% de dégâts toutes les 0,5s et amplifie les dégâts subis par la cible de 30% pendant 2s."
+        },
+        {
+          "name": "Incinérateur",
+          "description": "La douleur augmente le potentiel de Flint. Il récupère 40% de sa Santé max lorsque cette dernière est inférieure à 50 %. Activable qu’une fois par combat."
+        },
+        {
+          "name": "Diffusion de Chaleur",
+          "description": "La chaleur du feu de Flint représente l’espoir dans les moments difficiles et augmente la Vitesse d’Attaque de tes héros de 7%"
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Pyromane",
+          "description": "Chaque petite flamme peut déclencher de grands incendies. Flint augmente les dégâts infligés par son infanterie de 100%."
+        },
+        {
+          "name": "Volonté Ardente",
+          "description": "Le feu de Flint est un excellent outil d’intimidation, qui augmente l’attaque de 25% pour toutes les troupes."
+        },
+        {
+          "name": "Immolation",
+          "description": "Flint déchaîne les flammes de sa colère qui brûlent tout sur son passage, augmentant la létalité de toutes les troupes de 25%."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/flint-2/"
+  },
+  {
+    "id": "flora",
+    "name": "Flora",
+    "rarity": "Légendaire",
+    "role": "Lancier",
+    "generation": "S10",
+    "description": "Flora n’est pas une personne foncièrement antipathique, ni arrogante. Son attitude distante vient du fait qu’elle préfère simplement la nature et les plantes aux interactions sociales complexes. Flora préfère de loin prendre soin de la nature et elle le fait, parfois pendant plusieurs jours, dans une serre spéciale construite par Zinman et Jessie. Flora apprécie tout de même la compagnie des autres, mais ne s’intéresse vraiment qu’à certaines d’entre elles. Lydia, sa collègue botaniste et experte en agriculture, est une grande source de joie. Jessie aussi, dont l’ingéniosité a permis de concevoir le régulateur de température de la serre. Avec des esprits aussi similaires, Flora peut profiter...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Enveloppement",
+          "description": "Face à ses ennemis, Flora invoque une vigne véloce. Inflige Attaque*100%/110%/120%/130%/140% de Dégâts de Zone et étourdit sa cible 2s."
+        },
+        {
+          "name": "Floraison",
+          "description": "Flora recouvre la zone cible de graines d’Adoria toxiques qui infligent Attaque*20%/25%/30%/35%/40% de Dégâts de Zone, puis se transforment en une Rose d’Adoria carnivore face aux héros. Elle hérite de 10%/15%/20%/25%/30% des attributs de Flora et attaque les ennemis proches."
+        },
+        {
+          "name": "Force de la Nature",
+          "description": "Ce qui ne tue pas les cultivateurs et leurs cultures les rend plus forts. Flora et les plantes invoquées gagnent 2%/4%/6%/8%/10% de Santé et 4%/8%/12%/16%/20% de Défense."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Enchevêtrement de Vignes",
+          "description": "Flora jonche le sol de vignes acérées pour entraver les soldats ennemis. Confère à toutes les troupes 50 % de chances d’augmenter de 10%/20%/30%/40%/50% les dégâts qu’elles infligent aux ennemis."
+        },
+        {
+          "name": "Plantation",
+          "description": "Le feuillage défensif de Flora réduit de 5%/10%/15%/20%/25% les Dégâts Subis par l’Infanterie, tandis qu’une meilleure coordination entre la Rose d’Adoria et les Lanciers permet des attaques conjointes infligeant 5%/10%/15%/20%/25% de dégâts bonus."
+        },
+        {
+          "name": "Pollen Hallucinatoire",
+          "description": "Le pollen hallucinatoire de Flora augmente de 6%/12%/18%/24%/30% les Dégâts Subis par l’Infanterie ennemie tout en diminuant de 6%/12%/18%/24%/30% les Dégâts Infligés par les Tireurs ennemis. Dure 2 tours, tous les 4 tours."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/flora-2/"
+  },
+  {
+    "id": "fred",
+    "name": "Fred",
+    "rarity": "Légendaire",
+    "role": "Lancier",
+    "generation": "S7",
+    "description": "« Montrez-moi où est l’incendie. Je m’en occupe ! » Fred est un élément crucial des sapeurs-pompiers de la ville depuis de nombreuses années : c’est le premier à s’aventurer à travers le grand feu, et le dernier à abandonner les domiciles des survivants aux flammes. Ses années de loyaux services ont fait naître un fort sentiment de gratitude chez les survivants reconnaissants de tous ses efforts. Un chef pompier doit aussi être rusé. Fred n’a pas survécu aussi longtemps sans développer une compréhension étrange des scénarios inhabituels et un sixième sens du risque. C’est la raison pour laquelle les derniers grands ingénieurs de la Dynastie Solaris lui ont offert le fameux « Anti-feu », un é...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Pluie d’Acide",
+          "description": "Fred fait pleuvoir sa formule acide spéciale sur la zone ciblée, infligeant Attaque*60/66/72/78/84% de dégâts toutes les 0.5 seconde tout en augmentant les dégâts subis par les cibles de 15 % pendant 3 secondes."
+        },
+        {
+          "name": "Canon à Eau",
+          "description": "Fred asperge sa cible d’eau, lui retirant ses bonus de combat tout en lui infligeant des dégâts égaux à Attaque*200/220/240/260/280%."
+        },
+        {
+          "name": "Répondant Idéal",
+          "description": "Fred performe mieux en situation de stress, ce qui augmente son Attaque de 8/12/16/20/24% et sa Défense de 25/37.5/50/62.5/75% lorsque sa Santé est inférieure à 50 %."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Suppression Hydraulique",
+          "description": "Les salves d’eau de Fred détruisent l’élan de l’adversaire, réduisant la létalité de toutes les Troupes ennemies de 4/8/12/16/20%."
+        },
+        {
+          "name": "Acidification",
+          "description": "Fred recouvre les boucliers de l’Infanterie ennemie d’un mélange acide spécial, amplifiant les dégâts qu’elle subit de 4/8/12/16/20%."
+        },
+        {
+          "name": "Porte-flot",
+          "description": "En tant que maître des pressions à la fois hydraulique et tactique, les Lanciers de Fred infligent 40/80/120/160/200% de dégâts bonus tous les 4 coups et réduisent les dégâts infligés par les troupes ennemies de 4/8/12/16/20% au tour suivant."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/fred-2/"
+  },
+  {
+    "id": "freya",
+    "name": "Freya",
+    "rarity": "Légendaire",
+    "role": "Lancier",
+    "generation": "S8",
+    "description": "Freya pensait autrefois que la Toundra était la pire chose qui puisse arriver au monde. Le Fléau de la Lune Sanglante a prouvé qu’elle avait tort. Le nom de la ville natale de Freya a été perdu dans les livres d’histoire. On l’appelle désormais l’Enfer, le Pays Sans-retour ou la Ville Abandonnée. Ses rues autrefois animées sont couvertes de brouillard. Personne ne s’y aventure. Mais si un voyageur égaré s’aventurait à proximité, il pourrait encore entendre quelque chose : des cris et des hurlements qui le glaceraient jusqu’aux os. En tant que Garde de Nuit, Freya et ses collègues sentinelles étaient bien protégés aux abords de la ville, dans une tour et avec de quoi manger, lorsque la Lune S...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Chaîne de Séparation",
+          "description": "Freya attaque la cible avec des chaînes, infligeant une Attaque *200/220/240/260/280% de dégâts à la cible et aux ennemis environnants, et laissant une marque sur la cible. Lorsque la cible marquée est attaquée, 40/50/60/70/80% des dégâts seront infligés aux ennemis environnants (temps de recharge du déclencheur : 0,5s)."
+        },
+        {
+          "name": "Liaison Épineuse",
+          "description": "Freya enchaîne les coups et lie la cible, infligeant Attaque*100/110/120/130/140% de dégâts tout en l’immobilisant pendant 1,5 s."
+        },
+        {
+          "name": "Furie Cristalline",
+          "description": "L’état de Freya se manifeste régulièrement en une attaque féroce, augmentant son Taux de Coup Crit. de 60/70/80/90/100% toutes les 8/7/6/5/4 attaques normales."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Brouillard de Guerre",
+          "description": "Freya lance un fumigène pour obscurcir la vision des ennemis, réduisant l’Attaque des Troupes ennemies de 4/8/12/16/20%."
+        },
+        {
+          "name": "Faux de la Lune Sanglante",
+          "description": "Freya terrorise ses ennemis avec son arme incurvée. Après avoir lancé une attaque normale, elle a 50 % de chances d’effectuer Fauchage, ce qui inflige 20/40/60/80/100% de dégâts."
+        },
+        {
+          "name": "Vengeance Nocturne",
+          "description": "Freya perturbe les attaques ennemies en lançant une attaque surprise qui perce la défense ennemie, diminuant ainsi les dégâts subis de 3/6/9/12/15% tout en augmentant de 3/6/9/12/15% les dégâts infligés par les Infanteries et les Tireurs de Freya."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/freya-2/"
+  },
+  {
+    "id": "gatot",
+    "name": "Gatot",
+    "rarity": "Légendaire",
+    "role": "Infanterie",
+    "generation": "S6",
+    "description": "Gatot est un valeureux guerrier et un commandant hors pair. Il vient d’un pays lointain avec une escouade d’élite, apparemment à la recherche de quelque chose dans la toundra. On sait peu de choses son passé. Incertains de sa position, de nombreux Chefs de la toundra gardent leurs distances avec lui. Pour une raison que l’on ignore également, Gatot et ses partisans sont très hostiles à l’égard de Phaéton. Croyant fermement à « l’ennemi de mon ennemi est mon ami », l’Alliance de l’Aube a de grands espoirs pour Gatot. Il n’a peut-être pas envie de rejoindre l’alliance, mais il est impressionné par la bravoure dont font preuve les guerriers dans leurs combats contre Phaéton. La première collabo...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Volonté du Roi",
+          "description": "En tant qu’héritier des rois, Gatot active un Bouclier de Volonté conférant une protection égale à l’Attaque* 220/260/300/340/380% qui sera retiré en premier. Dure 5s."
+        },
+        {
+          "name": "Authorité Royale",
+          "description": "L’aura royale inhérente à Gatot intimide tous les héros ennemis réduisant leur Attaque de 1/2/3/4/5% tout en augmentant la sienne de 1/2/3/4/5% *nombre de héros intimidés pendant 3s."
+        },
+        {
+          "name": "Danse Royale",
+          "description": "Les capacités exceptionnelles de Gatot au combat, semblables à une puissante danse guerrière, lui donnent 3/6/9/12/15% de chances d’esquiver les Attaques Normales de l’ennemi et 4/8/12/16/20% au Taux de Coup Critique."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Garde en Or",
+          "description": "Gatot commande ses troupes avec des tactiques de garde impérial, augmentant la défense de son infanterie de 6/12/18/24/30%."
+        },
+        {
+          "name": "Don dur Roi",
+          "description": "Les grands rois bénissent l’Infanterie de Gatot, accordant à celle-ci une protection égale à l’Attaque*6/12/18/24/30% à chacune de ses frappes, et ce, pendant 1 tour."
+        },
+        {
+          "name": "Légion Royale",
+          "description": "La formidable légion de Gatot terrorise les ennemis, ce qui réduit leur Attaque de 5/10/15/20/25%."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/gatot-2/"
+  },
+  {
+    "id": "gina",
+    "name": "Gina",
+    "rarity": "Épique",
+    "role": "Tireur",
+    "generation": "S0",
+    "description": "Concise, muette et réservée, tous ces traits font de Gina l'une des survivantes les moins abordable de la Ville. Bien sûr, le fait de mener une redoutable bande de mercenaires y est probablement pour quelque chose. \"Vous ferais mieux de prier pour qu'elle reste à notre côtés, ce serait une adversaire féroce\", dit Sergueï à son sujet. Les tactiques de Gina sont impitoyables, ses talents d'archères sont légendaires et ses flèches explosives font trembler les ennemis. Gina est également une commandante extrêmement agressif qui déploie des stratégies de type « guérilla », lançant de multiples fronts d'attaques pour assurer une confusion maximale chez l'ennemi. Les mercenaires ont généralement un...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Tie Incendiraire",
+          "description": "Le Tir Incendiaire de Gina inflige Attaque*290% de dégâts à une cible ainsi qu'Attaque*98% de dégâts aux cibles proches. Messagère du Vent Gina améliore le design de son arbalète, augmentant sa Vitesse d'Attaque de 30%. Oeil de Lynx Gina peut rapidement saisir la faiblesse d'un ennemi, augmentant son Taux de Coup Crit de20%."
+        },
+        {
+          "name": "Messagère du Vent",
+          "description": "Gina améliore le design de son arbalète, augmentant sa Vitesse d'Attaque de 30%."
+        },
+        {
+          "name": "Oeil de Lynx",
+          "description": "Gina peut rapidement saisir la faiblesse d'un ennemi, augmentant son Taux de Coup Crit de20%."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Entraînement a l'Endurance",
+          "description": "On peut compter sur le programme d'entraînement strict de Gina pour réduire le coût de l'Endurance du Chef de 20%. Rythme Soutenu Gina est une cavalière rapide et agressive dans la nature. Augmente la Vitesse de Marche de 100%."
+        },
+        {
+          "name": "Rythme Soutenu",
+          "description": "Gina est une cavalière rapide et agressive dans la nature. Augmente la Vitesse de Marche de 100%."
+        },
+        {
+          "name": "Conseils de Greg",
+          "description": "Loading ... TÉLÉCHARGER LE JEU NOS MÉDIAS CONTRIBUTEURS flodu Edited 2 times Lux Edited 1 times"
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/gina-2/"
+  },
+  {
+    "id": "gisele",
+    "name": "Gisèle",
+    "rarity": "Légendaire",
+    "role": "Infanterie",
+    "generation": "S10",
+    "description": "La petite fille originaire d’Oestermore ne ressemble pas aux plus grands génies de la mécanique. Et pourtant, il s’agit là de la plus jeune personne à avoir reçu le titre de maître artisan. De plus, c’est en grande partie grâce à celle-ci qu’Oestermore a été doté d’une panoplie de nouveaux gadgets, tels que la tourelle auto, le garde-méca ou les engins volants sans pilote. Bien que ces gadgets soient des plus utiles, le meilleur d’entre eux reste le mini bouclier personnel de Gisèle, qui tente de faire pour un individu ce que les plus gros boucliers font pour les villes : les protéger des coups d’épée et des tirs mousquet. Des essais sont en cours de réalisation, l’appareil n’est « pas tout ...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Super-charge",
+          "description": "Gisèle surcharge ses bras mécaniques en Mode Attaque pendant 5s. Confère 50 d’Énergie tout en augmentant la Vitesse d'Attaque de 20%/30%/40%/50%/60%, et la Défense de 50%/75%/100%/125%/150%."
+        },
+        {
+          "name": "Marteau d’Acier",
+          "description": "Gisèle frappe la zone cible de ses bras mécaniques. Inflige Attaque*100%/110%/120%/130%/140% de dégâts de Zone d’Effet tout en lui conférant 25 d’Énergie."
+        },
+        {
+          "name": "Bouclier Portable",
+          "description": "Gisèle prépare un mini bouclier à activer une fois qu’elle a 100 d’Énergie. Il est égal à son Attaque*70%/100%/130%/160%/190% pendant 3s. Chaque Attaque Normale lui confère 3/6/9/12/15 d’Énergie."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Défense Composite",
+          "description": "La technologie de pointe qu’utilise Gisèle augmente la Défense de l’Infanterie de 6%/12%/18%/24%/30%."
+        },
+        {
+          "name": "Travail de Fouille",
+          "description": "Gisèle est douée pour récupérer les matériaux laissés sur le champ de bataille. L’Infanterie sous son commandement a 40 % de chances d’augmenter la Défense de toutes les Troupes de 10%/20%/30%/40%/50% pendant 1 tour."
+        },
+        {
+          "name": "Bouclier Expérimental",
+          "description": "Gisèle fournit une version expérimentale de son bouclier à toutes les troupes, ce qui leur donne 40 % de chances de réduire leurs Dégâts Subis de 10%/20%/30%/40%/50%."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/gisele/"
+  },
+  {
+    "id": "gordon",
+    "name": "Gordon",
+    "rarity": "Légendaire",
+    "role": "Lancier",
+    "generation": "S6",
+    "description": "Malgré son air érudit, Gordon est une présence terrifiante, surtout pour ceux qu’il considère comme n’ayant pas à cœur les intérêts des civils et des villes de la Toundra. En d’autres termes, les pillards ont beaucoup à craindre de la réputation de Gordon en tant que « plus grand empoisonneur de notre époque ». Le bouclier le plus solide et l’armure la plus résistante ne pourront rien contre l’arme de prédilection de Gordon : la toxine lente pour l’homme qu’il souhaite immobiliser ou l’élixir de douleur pour celui qu’il veut torturer sans laisser de traces. Gordon, résistant au poison, n’a pas non plus à craindre ses propres dispositifs. Comme l’a noté avec joie Bahiti : « Nous devrions reme...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Explosion de Poison",
+          "description": "Gordon lance un vase qui se désintègre en un brouillard toxique, infligeant Attaque*50/55/60/65/70% de dégâts aux ennemis proches toutes les 0,5s pendant 3s."
+        },
+        {
+          "name": "Molotov Toxique",
+          "description": "Gordon lance une fiole chimique avec précision et empoisonne la cible, lui infligeant Attaque*25/27.5/30/32.5/35%> toutes les 0,5s tout en augmentant ses Dégâts Subis de 5/10/15/20/25% pendant 2s."
+        },
+        {
+          "name": "Tolérisation",
+          "description": "Le corps de Gordon s’est adapté à la surexposition toxique en générant de nouvelles réactions, augmentant sa Défense de 25/37.5/50/62.5/75%."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Infusion Venimeuse",
+          "description": "Gordon plonge les armes des Lanciers dans le venin. Toutes les 2 attaques, les Lanciers infligent 20/40/60/80/100% de dégâts supplémentaires et applique poison à la cible pour 1 tour. Les ennemis empoisonnés infligent 4/8/12/16/20%de dégâts en moins."
+        },
+        {
+          "name": "Terreur Chimique",
+          "description": "Les armes envenimées de Gordon terrorisent les ennemis, augmentant les Dégâts Infligés par les Lanciers de 30/60/90/120/150% tout en réduisant les Dégâts Infligés par les ennemis de 6/12/18/24/30% pendant 1 tour, tous les 3 tours."
+        },
+        {
+          "name": "Rejet Toxique",
+          "description": "Gordon génère un brouillard bio-toxique défensif qui désoriente l’Infanterie de première ligne ennemie, augmentant les Dégâts Subis par celle-ci de 6/12/18/24/30%, tout en bloquant la ligne de vue des Tireurs ennemis pour réduire les Dégâts Infligés par ces derniers de 6/12/15/24/30% pendant 2 tours, tous les 4 tours."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/gordon-2/"
+  },
+  {
+    "id": "greg",
+    "name": "Greg",
+    "rarity": "Légendaire",
+    "role": "Tireur",
+    "generation": "S3",
+    "description": "Pour Greg, le monde gelé est rempli de dangers. Seul l’environnement le plus rude peut déshumaniser quelqu’un et faire ressortir son côté maléfique. « C’est pourquoi nous avons besoin d’ordre », dit-il. Greg tente de rétablir l’ordre du monde avec rationalité et règlements, il se consacre au maintien de la dignité de la loi. En tant que juge, il est impartial et dévoué à ce travail, mais il est souvent saboté par les autres à cause de ça. Sa vie a été mise en danger plus d’une fois, mais il n’a jamais renoncé. Au contraire, il est devenu plus déterminé que jamais après avoir traversé de nombreuses situations de vie ou de mort. C’est son avertissement pour les bandits : Un jour, vous serez sa...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Vent Vertueux",
+          "description": "Invoque une cage venue du ciel, qui inflige Attaque*224%. de dégâts aux ennemis à portée tout en les étourdissants pendant 2s."
+        },
+        {
+          "name": "Justice Poétique",
+          "description": "Juge un ennemi et lui impose une sanction ou une compensation. La sanction inflige à la cible des dégâts d’une valeur de l’Attaque de Greg*300%, tandis que la compensation restaure pour la cible de la Santé d’une valeur de l’Attaque de Greg*50 %."
+        },
+        {
+          "name": "Jugement équitable",
+          "description": "Punit sévèrement les ennemis pour les crimes qu’ils ont commis en augmentant les dégâts qu’ils subissent de 30% pendant 3s."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Glaive de la Justice",
+          "description": "Greg transforme les Troupes en glaive de la justice invincible et donne à leur Attaque 20 % de chances d'augmenter les dégâts infligés de 40% pendant 3 tours."
+        },
+        {
+          "name": "Loi Dissuasive",
+          "description": "Greg utilise la loi pour intimider les bandits et donne à l’Attaque des Troupes 20 % de chances de réduire les dégâts infligés par les 50%. pendant 2 tours."
+        },
+        {
+          "name": "L'Ordre",
+          "description": "La foi de Greg dans la loi et l'ordre est une source d'inspiration pour tous, qui augmente la santé de 25% pour toutes les troupes."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/greg-2/"
+  },
+  {
+    "id": "gregory",
+    "name": "Grégory",
+    "rarity": "Légendaire",
+    "role": "Infanterie",
+    "generation": "S8",
+    "description": "« Pour la gloire de l’empire ! Pour l’ancien Solaris ! » Le cri de guerre passionné de Grégory n’a jamais faibli, même si aujourd’hui l’Empire Solaris n’est plus qu’un lointain souvenir. Le règne de l’Empire a pris fin le jour où le Château Solaire est tombé aux mains d’une armée de bandits. La Toundra avait parlé. Chacun était livré à lui-même, y compris les soldats de Grégory qui, comme beaucoup d’anciens militaires Solaris, ont été contraints à la vie de mercenaire pour joindre les deux bouts. Pourtant, dans son cœur, Grégory n’a cessé de croire au retour des beaux jours l’Empire, où la bannière Solaris pourrait à nouveau flotter au sommet du Château Solaire. Ses hommes sont moins optimis...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Épée de la Montagne",
+          "description": "Grégory se prépare à une frappe furieuse, infligeant Attaque*100/110/120/130/140% de dégâts de Zone d’Effet tout en faisant reculer et en étourdissant les ennemis proches pendant 1 s."
+        },
+        {
+          "name": "Bouclier de Parade",
+          "description": "Grégory place son épée en position défensive, ce qui lui confère 10/20/30/40/50% de chances de réduire de moitié les dégâts qu’il subit."
+        },
+        {
+          "name": "Volonté de Sacrifice",
+          "description": "Même si Grégory tombe, son exemple perdure, augmentant l’Attaque des troupes alliées de 8/12/16/20/24% pendant 5 s après la défaite de Grégory."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Légion du Soleil",
+          "description": "Grégory nourrit les talents latents que ses Troupes ignoraient posséder, ce qui augmente l’Attaque de celles-ci de 3/6/9/12/15% ainsi que leur Défense de 2/4/6/8/10%."
+        },
+        {
+          "name": "Attaque Chargée",
+          "description": "Grégory inspire tout le monde par sa bravoure et son enthousiasme, ce qui octroie aux attaques normales des Troupes 5/10/15/20/25% de chances d’infliger des dégâts critiques."
+        },
+        {
+          "name": "Incassable",
+          "description": "Grégory forme des lignes défensives incassables, réduisant les Dégâts Subis par l’Infanterie de 4/8/12/16/20%."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/gregory-2/"
+  },
+  {
+    "id": "gwen",
+    "name": "Gwen",
+    "rarity": "Légendaire",
+    "role": "Tireur",
+    "generation": "S4",
+    "description": "Gwen et Nora suscitent souvent des impressions différentes au premier abord, bien qu’elles soient toutes deux des commandantes de l’Alliance de l'Aube aussi respectées l’une que l’autre. Au commande d’une brigade mécanique, Nora excelle dans les charges aussi rapides que l’éclair, perturber les formations ennemies, les embuscades et les raids audacieux. En revanche, Gwen dégage une aura scientifique et intellectuelle. Sa réputation au sein de l’Alliance de l'Aube vient de ses machines volantes révolutionnaires, capables de repérer les mouvements de l’ennemi sur le champ de bataille depuis les airs. Pilote d'exception, Gwen est à l’origine d’inventions complexes qui ont permis de mener à bien...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Salve",
+          "description": "Gwen déclenche une salve dévastatrice contre les rangs arrières ennemis (héros en premier), infligeant une Attaque*252% de Dégâts de Zone d'effet. Les ondes de choc réduiront aussi la vitesse d'attaque de la cible de 50% pendant 2s."
+        },
+        {
+          "name": "Sniper des Airs",
+          "description": "Gwen déclenche une frappe de précision aérienne dévastatrice contre la cible (héros en premier), infligeant une Attaque*140% de dégâts avec 50% de chance de doubler les dégâts infligés."
+        },
+        {
+          "name": "Feu de l'Enfer",
+          "description": "Gwen lance une grenade incendiaire pour brûler toutes les cibles ennemis dans la zone, infligeant une Attaque*49% de dégâts par seconde, pendant 3s."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Vision de L'aigle",
+          "description": "Gwen fournit une vision illimitée des points faibles de l'ennemi durant les vols, augmentant les dégâts reçus par la cible de 25%."
+        },
+        {
+          "name": "Domination Aérienne",
+          "description": "Gwen maîtrise les cieux, donnant à l'attaque de toutes les troupes 100%de dégâts supplémentaires toutes les cinq attaques, et infligeant à la cible 15% de dégâts supplémentaires pour sa prochaine attaque reçue."
+        },
+        {
+          "name": "Maître de l'Explosion",
+          "description": "Gwen équipe ses Tireurs de grenades, infligeant 50% de dégâts supplémentaires à tous les ennemis toutes les 4 attaques."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/gwen-3/"
+  },
+  {
+    "id": "hank",
+    "name": "Hank",
+    "rarity": "Légendaire",
+    "role": "Infanterie",
+    "generation": "",
+    "description": "Au sommet de la vaste toundra se trouvent des régions où l’humanité lutte pour sa survie, que ce soit à cause de l’environnement rude ou de la présence de bêtes sauvages. La mission de l’Alliance Brise-glace consiste à conquérir ces terres dangereuses et à élargir les horizons de la civilisation humaine afin de survivre à cet hiver interminable marqué par des vents violents et des fortes chutes de neige. En tant que pionnier intrépide, Hank fait partie de cette Alliance. Doté d’une force et d’un courage exceptionnels, Hank a développé une immense détermination au cours de ses décennies d’aventures pionnières, notamment lors d’innombrables affrontements avec des bandits sur des banquises sans...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Entailles Frénétiques",
+          "description": "Hank passe sa scie circulaire en mode « Frénétique » pour effectuer deux entailles consécutives. Chaque entaille inflige Attaque*120%/130%/140%/150%/160% de dégâts aux ennemis frontaux à portée, tout en réduisant leur Défense de 10%/15%/20%/25%/30% pendant 2s."
+        },
+        {
+          "name": "Énergie Immédiate",
+          "description": "Le générateur de secours de Hank s’active lorsque les choses se compliquent, augmentant la puissance destructrice de sa scie circulaire. Lorsque la Santé de Hank passe en dessous de 50 %, son Attaque augmente de 10%/15%/20%/25%/30%. Déclenchable une fois par combat."
+        },
+        {
+          "name": "Recyclage",
+          "description": "Passé maître dans l’art d’improviser, Hank peut se servir des matériaux récupérés sur le terrain pour se soigner. 10%/15%/20%/25%/30% des dégâts infligés par Hank sont convertis en PV pour sa Santé."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Rage Grondante",
+          "description": "Entre la rage de Hank et le vrombissement de sa tronçonneuse, l’esprit combatif des troupes s’échauffe. Booste la Létalité des troupes de 5%/10%/15%/20%/25%."
+        },
+        {
+          "name": "Étincelles Fusantes",
+          "description": "Les étincelles de la tronçonneuse boostent le moral des alliés. Toutes les 5 attaques de l’Infanterie de Hank, les dégâts infligés par les troupes alliées augmentent de 5%/10%/15%/20%/25% et les dégâts subis diminuent de 5%/10%/15%/20%/25%."
+        },
+        {
+          "name": "Force Rugissante",
+          "description": "Les attaques sauvages de Hank minent le moral de l’ennemi. Tous les 4 tours, les dégâts subis par l’Infanterie ennemie augmentent de 6%/12%/18%/24%/30% et les dégâts infligés par les Tireurs ennemis diminuent de 6%/12%/18%/24%/30%. Cet effet dure 2 tours."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/hank-3/"
+  },
+  {
+    "id": "hector",
+    "name": "Hector",
+    "rarity": "Légendaire",
+    "role": "Infanterie",
+    "generation": "S4",
+    "description": "Rencontre Hector, la star de l'Arène, champion incontestable du nouveau monde du combat de gladiateurs de l'ère post-Grand froid. Voici un homme qui cherche des adversaires dignes de ce nom et qui les élimine, ce qui contribue grandement à son sens de l'honneur et à son estime de soi. L'approche du combat d'Hector ressemble à celle d'un violent orage ou d'une tornade écrasante, conçue pour ne pas laisser à l'ennemi le temps de respirer avant d'être écrasé. Néanmoins, il ne faut pas croire qu'Hector est une brute. Au contraire, il est réputé sur le circuit de l'arène pour sa connaissance approfondie des styles de combat mixtes et de la guerre psychologique. Les combattants comme Hector se son...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Tourbillon d'épée",
+          "description": "Hector déclenche un tourbillon d'épée, augmentant la vitesse d'attaque de 120% qui l'immunise contre les effets Gel, Étourdir et autres effets de contrôle, pendant 4s."
+        },
+        {
+          "name": "Desperado",
+          "description": "Hector aime le danger, réduisant les dégâts reçus de 60% lorsqu'il a moins de 50% de Santé."
+        },
+        {
+          "name": "Montée d'Adrénaline",
+          "description": "Danger mortel est un puissant élixir pour la volonté farouche d'Hector. Hector obtient + 48% d'Attaque lorsqu'il a moins de 50% de Santé."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Instincts de Survie",
+          "description": "Guerrier chevronné doté d'une capacité exceptionnelle de compréhension du champ de bataille, la présence d'Hector a 40 % de chances de réduire les dégâts reçus de 50% pour toutes les troupes."
+        },
+        {
+          "name": "Rampant",
+          "description": "Hector excelle dans les raids sur les positions fortifiées avec une bonne coordination des Tireurs, augmentant les dégâts infligés par l'Infanterie de 200% et ceux infligés par les Tireurs de 100%, prend effet pendant 10 attaques, chaque attaque boostant les dégâts de 85% de la précédente."
+        },
+        {
+          "name": "éclair",
+          "description": "Hector a maîtrisé la stratégie offensive, ce qui donne à l'attaque de toutes ses troupes 25 % de chances d'infliger 20% de dégâts à l'attaque."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/hector-2/"
+  },
+  {
+    "id": "hendrik",
+    "name": "Hendrik",
+    "rarity": "Légendaire",
+    "role": "Tireur",
+    "generation": "S7",
+    "description": "Le Capitaine Hendrik croit fermement à la légende de la « Nation Engloutie ». Il a dédié la majeure partie de sa vie à explorer les profondeurs de l’océan à bord de son sous-marin bien-aimé, le Neptune, uniquement à la recherche des mythiques ruines perdues. De temps en temps, il remonte à la surface pour interagir avec le monde extérieur, échangeant des trésors trouvés dans l’océan contre des provisions. S’il est bien élevé d’un côté, il parle et se comporte parfois de manière excentrique de l’autre. Beaucoup pensent qu’il est devenu fou. Après tout, les plus de dix mille heures passées à explorer les profondeurs de la mer ont dû l’affecter psychologiquement. Néanmoins, ses connaissances ap...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Chant de R’lyeh",
+          "description": "Hendrik invoque d’anciens esprits des abysses pour attaquer les ennemis, ce qui inflige Attaque*220%/240%/260%/280%/300% aux cibles à portée tout en les étourdissant pendant 1,5s."
+        },
+        {
+          "name": "Ancre Abaissée",
+          "description": "Le Capitaine Hendrik fait preuve d’une force surhumaine en jetant une ancre lourde, ce qui inflige Attaque*100%/110%/120%/130%/140% de dégâts aux ennemis à portée."
+        },
+        {
+          "name": "Baiser de Lamproie",
+          "description": "Le Capitaine Hendrik possède l’étrange capacité à exploiter le pouvoir des autres, infligeant 0.5%/1%/1.5%/2%/2.5% de dégâts supplémentaire pour chaque ennemi vaincu (max 15 cumulables)."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Ravage des Vers",
+          "description": "Le capitaine Hendrik envoie un gigantesque taret ronger l’armure de ses ennemis, ce qui réduit la Défense de leurs troupes de 5%/10%/15%/20%/25%."
+        },
+        {
+          "name": "Armure de Bernaches",
+          "description": "Hendrik recouvre les Troupes alliées d’une couche de bernaches tous les 4 tours, ce qui augmente leur Défense de 6%/12%/18%/24%/30% pendant 2 tours."
+        },
+        {
+          "name": "Héritier de Dagon",
+          "description": "Tous les 3 tours, l’esprit de l’ancien esprit abyssal s’associe aux Tireurs d’Hendrik pour lancer une attaque qui inflige 8%/16%/24%/32%/40% de dégâts aux ennemis."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/hendrik-2/"
+  },
+  {
+    "id": "hervor",
+    "name": "Hervor",
+    "rarity": "Légendaire",
+    "role": "Infanterie",
+    "generation": "S9",
+    "description": "Les cimes glacées de Sathla dominent majestueusement le grand-nord glacial. Ces terres gelées abritent un royaume impitoyable dont Hervor est la Chef. Ici, il n’y ni Chaudières, ni Villes. Seule la survie compte : dans de profondes grottes hivernales ou dans des bastions, même si, fut une époque, survivre était bien plus simple que maintenant. Cependant, le peuple est résistant. Bien avant le Grand Froid, il enterrait toujours ses frères plus faibles dans la montagne. Le titre de Chef de Sathla donne de la crédibilité à certaines légendes concernant Hervor : ses bras seraient aussi costauds que des troncs d’arbre, ses cris de guerre déclencheraient des avalanches et sa peau résisterait à l’a...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Terrasseuse",
+          "description": "Hervor frappe le sol de son marteau avec une force remarquable. Inflige Attaque*100/110/120/130/140% de dégâts aux ennemis frontaux, un étourdissement d’une seconde ainsi qu’un état d’Intimidation qui réduit l’Attaque ennemie de 25 % pendant 3 secondes."
+        },
+        {
+          "name": "Force des Montagnes",
+          "description": "La puissance d’Hervor est terrifiante : elle octroie aux attaques normales 5/10/15/20/25% de chances d’infliger « Intimidation », ce qui augmente les dégâts subis par les ennemis de 3/6/9/12/15% (cumulable 3x max)."
+        },
+        {
+          "name": "Bras de Pierre",
+          "description": "La vie rude en montagne a doté Hervor d’une endurance surhumaine, réduisant ses dégâts reçus de 5/10/15/20/25% et devient immunisée à étourdissement, paralysie ou gel et autres effets de contrôle pendant les 9 premières secondes du combat."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Appel Sanguin",
+          "description": "Le cri de guerre sincère d’Hervor rend ses soldats intrépides, ce qui augmente la Létalité des troupes de 5/10/15/20/25%."
+        },
+        {
+          "name": "Immortelle",
+          "description": "La menace ennemie fait pâle figure face à la patrie d’Hervor. Les dégâts des Attaques Normales subies par son Infanterie sont réduits de 5/10/15/20/25% et de 6/12/18/24/30% pour les compétences ennemies."
+        },
+        {
+          "name": "Assoiffée de Combat",
+          "description": "Hervor et son Infanterie sont très attachées au concept du combat, ce qui réduit les dégâts subis par son Infanterie de 3/6/9/12/15% et tout en augmentant les dégâts qu’elle inflige de 2/4/6/8/10%."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/hervor-3/"
+  },
+  {
+    "id": "jasser",
+    "name": "Jasser",
+    "rarity": "Épique",
+    "role": "Tireur",
+    "generation": "S0",
+    "description": "Jasser est un érudit itinérant, un survivant doté d’un savoir encyclopédique, un bricoleur de génie, un scientifique brillant et un tireur d’élite. Libre comme l’air, Jasser a déjà voyagé davantage que la grande majorité des autres survivants. Et toujours, son but est demeuré le même : trouver un moyen de soigner ce monde troublé. Véritable puit de connaissance, Jasser serait un atout précieux à la fois pour l’Alliance de l’Aube que pour Phaethon, et il a reçu plusieurs propositions en ce sens. Bien que son idéologie soit plus en phase avec celle de l’Alliance, il n’est pas du genre à se consacrer aveuglément à une cause. Ainsi, il s’arrange pour partager avec les chefs de diverses cités suf...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Triple Volée",
+          "description": "Jasser vise avec précision et tire trois balles consécutives, infligeant une attaque* 100 %, une attaque*175%, et une attaque*210% de dégâts respectivement, la troisième étant un dégâts de zone d'effet."
+        },
+        {
+          "name": "Tir Suppressif",
+          "description": "Jasser mise sur son habilité au tir et sur une puissance de feu écrasante pour supprimer l'ennemi, infligeant une attaque*140% de dégâts et réduisant la vitesse d'attaque de l'ennemi de 50%pendant 2s."
+        },
+        {
+          "name": "Précision Innée",
+          "description": "La parfaite habilité au tir de Jasser est une seconde nature, infligeant une attaque de 24%."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Génie Tactique",
+          "description": "Le courage et la sagesse de Jasser enrichissent l'armée, augmentant les dégâts infligés de 25% pour toutes les troupes. Guerre éclairée La parfaite connaissance de Jasser augmente la vitesse de recherche de la ville de 15%."
+        },
+        {
+          "name": "Guerre éclairée",
+          "description": "La parfaite connaissance de Jasser augmente la vitesse de recherche de la ville de 15%."
+        },
+        {
+          "name": "Conseils de Greg",
+          "description": "Loading ... TÉLÉCHARGER LE JEU NOS MÉDIAS CONTRIBUTEURS flodu Edited 1 times Lux Edited 1 times"
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/jasser-2/"
+  },
+  {
+    "id": "jeronimo",
+    "name": "Jerónimo",
+    "rarity": "Légendaire",
+    "role": "Infanterie",
+    "generation": "S1",
+    "description": "Jerónimo est né avec une cuillère en argent dans la bouche. Il était l'héritier d'un Duc local dans l'ancien empire. Même après l'effondrement de l'ancien monde, il a conservé le style noble de l’habillement, de la bienséance et du discours. Beaucoup de gens n'aiment pas son comportement, mais personne ne peut nier que Jerónimo est un atout inestimable pour l'Alliance de l'Aube. C'est un épéiste extrêmement compétent. Les techniques de Jerónimo sont l'incarnation de la science et de l'art du combat à l'épée. Malheureusement, la complexité de ses techniques rend leur apprentissage presque impossible pour les autres soldats. Jerónimo est aussi l'un des meilleurs commandants de l'Alliance de l'...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Frappes en Combo",
+          "description": "Jerónimo lance en l’air les ennemis de la zone ciblée et enchaîne avec trois entailles, chacune infligeant Attaque*224% de dégâts."
+        },
+        {
+          "name": "L'Art du Sabre",
+          "description": "Chaque attaque de Jerónimo libère de l’énergie d’épée, infligeant Attaque*23% de dégâts aux ennemis dans une zone rectangulaire droit devant."
+        },
+        {
+          "name": "Loup Solitaire",
+          "description": "Jerónimo est passé maître dans l’art d’exploiter les avantages, obtenant un boost de +48% d’Attaque au-delà de 50 % de Santé."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Discours d'Avant-Combat",
+          "description": "Jerónimo prononce un discours de ralliement vibrant avant le combat, augmentant les dégâts infligés par toutes les troupes de 25%"
+        },
+        {
+          "name": "Mentor épeiste",
+          "description": "Jerónimo devient un maître dans l’art du maniement de l’épée, augmentant l’attaque de toutes les troupes de 25%."
+        },
+        {
+          "name": "Epeiste Expert",
+          "description": "Les techniques d'épéistes de Jéronimo aident les soldats à saisir les occasions qui se présentent au combat, augmentant les dégâts infligés de 30% pour toutes les troupes pendant 2 tours tous les 4 tours."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/jeronimo-2/"
+  },
+  {
+    "id": "jessie",
+    "name": "Jessie",
+    "rarity": "Épique",
+    "role": "Lancier",
+    "generation": "S0",
+    "description": "Jessie arrive toujours à inspirer ceux qui l'entourent, mais ce n'est pas sa compétence principale. Elle est une excellente Machiniste, si ce n'est LA meilleure. Ces Jessie qu'il faut remercie pour les inventions récentes : les chauffe-eau compacts, les convoyeurs à courroie automatiques pour les mines de fer et de charbon et les tronçonneuses à vapeur. Elles ont toutes contribué à améliorer la productivité et la qualité de vie. Jessie a aussi inventé une série de jouets et de bibelots pour enfants, moins utiles certes, mais très appréciés des familles. \"Il faut continuer a s'amuser, même si c'est la fin du monde\", dit-elle toujours. Enfin, ses dernières armes ont grandement contribué et amé...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Rafale de Tirs",
+          "description": "Jessie pulvérise les ennemies dans un rayon frontal en ouvrant le feu avec sa mitrailleuse, infligeant Attaque *75% de dégâts toutes les 0.5s pendant 2s. Amélioration de la Défense Jessie améliore son armure, augmentant la Défense de 70%. Amélioration de l'Arme l'arme améliorée de Jessie booste l'Attaque de 24%."
+        },
+        {
+          "name": "Amélioration de la Défense",
+          "description": "Jessie améliore son armure, augmentant la Défense de 70%."
+        },
+        {
+          "name": "Amélioration de l'Arme",
+          "description": "l'arme améliorée de Jessie booste l'Attaque de 24%."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Arsenal",
+          "description": "Jessie améliore toutes les armes, augmentant les Dégâts des Troupes alliés de 25%. Fortifications Jessie améliore considérablement les armures, réduisant les Dégats Subis par les alliés de 20%."
+        },
+        {
+          "name": "Fortifications",
+          "description": "Jessie améliore considérablement les armures, réduisant les Dégats Subis par les alliés de 20%."
+        },
+        {
+          "name": "Conseils de Greg",
+          "description": "Loading ... TÉLÉCHARGER LE JEU NOS MÉDIAS CONTRIBUTEURS flodu Edited 3 times Lux Edited 1 times"
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/jessie-2/"
+  },
+  {
+    "id": "karol",
+    "name": "Karol",
+    "rarity": "Légendaire",
+    "role": "Lancier",
+    "generation": "S9",
+    "description": "Sur le champ de bataille, un frémissement se fait entendre et un hurlement incomparable résonne. Grâce à cela, les alliés savent que le salut est proche et les ennemis tremblent de peur : la Brigade de l’Aigle est arrivée. Entre ses lances, ses épées et son acier purificateur, la Brigade de l’Aigle peut rapidement sillonner le terrain pour remporter des victoires cruciales pour sa cause. Karol est peut-être l’un des plus jeunes soldats de l’histoire de la Brigade, mais il a déjà acquis un statut quasi-légendaire auprès de ses hommes grâce à sa maîtrise de la guerre à cheval et à sa longue série de prouesses durant la guerre. La ville natale de Karol était connue avant le Grand Froid pour ses...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Charge de l’Aube",
+          "description": "Le soleil levant montre la voie pour la charge inébranlable de Karol, infligeant aux ennemis frontaux Attaque*200/220/240/260/280% de dégâts de zone tout en réduisant leur Défense de 5/10/15/20/25% pendant 2 secondes."
+        },
+        {
+          "name": "Frappe Foisonnante",
+          "description": "Karol lance une série de coups fulgurants qui inflige Attaque*100/110/120/130/140% de dégâts aux ennemis situés dans une certaine zone."
+        },
+        {
+          "name": "Victoire Éclatante",
+          "description": "Le goût de la victoire apporte un doux réconfort au guerrier, ce qui augmente l’Attaque de Karol de 4/6/8/10/12% pour chaque héros ennemi tombé au combat tout en restaurant 2/4/6/8/10% de Santé."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "En Retrait",
+          "description": "L’attaque est la meilleure défense lorsqu’il s’agit des diversions de la cavalerie de Karol. Réduit les dégâts subis par les troupes de 4/8/12/16/20%."
+        },
+        {
+          "name": "Brise-bouclier",
+          "description": "Karol sait exactement où l’Infanterie ennemie est la plus faible face à des forces comme les siennes, ce qui augmente, pour les troupes, les dégâts infligés aux Lanciers de 6/12/18/24/30% et ceux infligés à l’Infanterie de 5/10/15/20/25%."
+        },
+        {
+          "name": "Norme d’Époque",
+          "description": "Karol a transformé les leçons des brigades précédentes en une feuille de route pour la victoire. Augmente l’Attaque des troupes de 3/6/9/12/15% et la Défense de 2/4/6/8/10%."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/karol-3/"
+  },
+  {
+    "id": "ligeia",
+    "name": "Ligeia",
+    "rarity": "Légendaire",
+    "role": "Tireur",
+    "generation": "S10",
+    "description": "Ligeia est une femme aux multiples talents. Excellente chanteuse dont les mélodies sont connues à travers la Toundra, de grands chefs considèrent que c’est un honneur de l’avoir entendu se produire. Mais Ligeia est bien plus qu’il n’y paraît. Elle semble exercer un étrange pouvoir sur la société de la Toundra. Pourquoi les nobles se plient-ils à tous ses caprices ? Pourquoi certains chefs murmurent-ils son nom avec crainte ? Certains disent qu’elle serait une manipulatrice hors pair qui hypnotise le monde de sa voix ou qu’elle tisserait une toile invisible de magie noire. Si Ligeia a déjà répondu à ces rumeurs, ce n’est qu’en riant ou en déclarant que certains fans sont sans doute réellement...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Remontées Acides",
+          "description": "Ligeia invoque 3 Arachno-mécas lanceurs d’acide contre un ennemi, infligeant Attaque*70/77/84/91/98% de dégâts de zone tout en diminuant l’Attaque de l’Ennemi de 5/10/15/20/25% pendant 2 secondes."
+        },
+        {
+          "name": "Dame Araignée",
+          "description": "Ligeia déploie une toile d’acier contre un ennemi pour Attaque*50/55/60/65/70% de dégâts et 20/40/60/80/100% de chances de déclencher un piège « Résonance » pendant 5 secondes. Résonance redistribue les dégâts infligés à Ligeia sur la cible."
+        },
+        {
+          "name": "Dents Mécaniques",
+          "description": "Ligeia active le mode Reine Protectrice pour dévier un effet de statut négatif au prix d’une Araignée Sentinelle, mais bénéficie d’un boost de 8/12/16/20/24% d’Attaque pendant 10 secondes. Ligeia peut déployer jusqu’à 3 Araignées Sentinelles actives, dont 1 toutes les 10 secondes."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Poison Lent",
+          "description": "Ligeia libère un essaim d’Arachno-mécas mordants contre les ennemis bien armés, réduisant la Défense des ennemis de 5/10/15/20/25%."
+        },
+        {
+          "name": "Corrosion",
+          "description": "Ligeia ajoute des Arachno-mécas aux tirs des Tireurs, qui infligent 20/40/60/80/100% de dégâts bonus toutes les 2 attaques ; l’acide des araignées dissout l’armure ennemie, ce qui amplifie les dégâts reçus par la cible de 5/10/15/20/25% pendant 1 tour."
+        },
+        {
+          "name": "Pointe Toxique",
+          "description": "Ligeia trempe la pointe des flèches des Tireurs dans la toxine d’araignée, ce qui augmente les dégâts des Tireurs de 20/40/60/80/100% toutes les 2 attaques contre leur cible, tout en réduisant les dégâts qu’elles infligent de 4/8/12/16/20% pendant 1 tour."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/ligeia-3/"
+  },
+  {
+    "id": "lingxue",
+    "name": "Ling Xue",
+    "rarity": "Épique",
+    "role": "Lancier",
+    "generation": "S0",
+    "description": "Comme beaucoup de rescapés suite à la chute de l’Ancien Empire, Ling Xue a grandi une lance dans une main et une épée dans l’autre. Même avant l’arrivée du Grand Froid, sa légion de soldats terrorisait les bandits. Contrairement aux autres armées frontalières qui se terraient derrière les portes des villes, les Aigles de Fer de Ling préféraient sortir et se battre. Et ils excellaient dans ce domaine, frappant toujours l’ennemi en plein cœur. L’un des points forts de Ling Xue est sa parfaite maîtrise du terrain. Cela lui permet souvent de diviser et d’écraser des forces adverses beaucoup plus importantes en se lançant, par exemple, contre un camp ennemi de nuit pour semer la confusion. La plu...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Tourbillon Tempétueux",
+          "description": "Telle une tempête, Ling Xue lacère avec fureur la zone face à elle, infligeant Attaque*420% de dégâts."
+        },
+        {
+          "name": "Bourrasque Brutale",
+          "description": "Ling Xue commande les Aigles de Fer avec force et honneur, ce qui augmente l'Attaque de 48% lorsque sa Santé dépasse les 50%."
+        },
+        {
+          "name": "Mesure Désespérées",
+          "description": "Ling Xue fait toujours preuve d'ingéniosité lorsqu'elle se retrouve au pied du mur, et gagne 150%. de Défense lorsque sa Santé est en dessous de 50%."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Aura Terrifiante",
+          "description": "L'attaque cinglante de Ling Xue a perturbé la formation ennemie, ce qui réduit l'Attaque des Troupes adverses de 20%. Maîtrise Totale L'enseigne pratique et discipliné de Ling Xue augmente la Vitesse d'Entraînement de 20%."
+        },
+        {
+          "name": "Maîtrise Totale",
+          "description": "L'enseigne pratique et discipliné de Ling Xue augmente la Vitesse d'Entraînement de 20%."
+        },
+        {
+          "name": "Conseils de Greg",
+          "description": "Loading ... TÉLÉCHARGER LE JEU NOS MÉDIAS CONTRIBUTEURS Mickou Edited 14 times flodu Edited 4 times Lux Edited 1 times"
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/ling-shuang-2/"
+  },
+  {
+    "id": "lloyd",
+    "name": "Lloyd",
+    "rarity": "Légendaire",
+    "role": "Lancier",
+    "generation": "S9",
+    "description": "Lloyd est originaire d’Ostermore, la « ville des artisans », connue pour son incroyable savoir-faire mécanique. Sa famille est réputée pour son expertise en matière d’horlogerie. La grande tour d’horloge de la ville, où il réside actuellement, est le chef-d’œuvre de son père. Fils unique d’un maître artisan, Lloyd a fait preuve d’un talent exceptionnel dès son plus jeune âge, maîtrisant sans peine des compétences telles que le calibrage de la tour d’horloge et la réparation de montres à gousset complexes. Son père, souvent absorbé par son travail, n’avait que peu de temps à lui consacrer. C’est pourquoi Lloyd s’est fabriqué quelques « amis » : un joyeux oiseau en bronze et une grenouille rob...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Bombardement Rapide",
+          "description": "Lloyd invoque trois bombes à hélice pour attaquer la cible, chacune infligeant Attaque*70/77/84/91/98% de dégâts de Zone."
+        },
+        {
+          "name": "Concentration: Point Faible",
+          "description": "Lloyd tire sur les points faibles de la cible, ce qui inflige Attaque*100/110/120/130/140% et expose les faiblesses pendant 3s, durant lesquelles la cible subit 10/12.5/15/17.5/20% de dégâts en plus."
+        },
+        {
+          "name": "Perfection en Pratique",
+          "description": "Lloyd affine ses compétences de combattant avec son esprit d’artisan, ce qui augmente sa Vitesse d’Attaque 10/15/20/25/30%."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Invasion d'Oiseaux",
+          "description": "Lloyd invoque un grand nombre d’oiseaux mécaniques pour perturber les ennemis, ce qui réduit leur Létalité de 4/8/12/16/20%."
+        },
+        {
+          "name": "Bombe à Eclat de Givre",
+          "description": "Lloyd prépare une bombe spéciale pour les Lanciers qui explose tous les 3 tours, augmente leur attaque de 30/60/90/120/150% et libère un brouillard givré qui réduit la Létalité ennemie de 6/12/18/24/30% pendant 1 tour."
+        },
+        {
+          "name": "Bombe à éclat de Givre",
+          "description": "Lloyd prépare une bombe spéciale pour les Lanciers qui explose tous les 3 tours, augmente leur attaque de 30/60/90/120/150% et libère un brouillard givré qui réduit la Létalité ennemie de 6/12/18/24/30% pendant 1 tour."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/lloyd-2/"
+  },
+  {
+    "id": "logan",
+    "name": "Logan",
+    "rarity": "Légendaire",
+    "role": "Infanterie",
+    "generation": "S2",
+    "description": "Logan, qui possède une tête de lion et un corps d’acier, est l'un des plus féroces défenseurs de l'Alliance de l'Aube. Même s’il est l'un des premiers fondateurs de l'Alliance de l'Aube, Logan est l’inverse de ses collègues, qui sont plutôt académiques. Il compense son manque de raffinement par sa détermination ; et il compense également son manque d’élégance par un tempérament de feu qui, comme il le dit si bien, donne des résultats. Mais cela ne veut pas dire qu'il est étranger aux méthodes plus savantes. Logan est l'un des meilleurs ingénieurs au monde. L'armure à vapeur qui le propulse à travers la toundra est d’ailleurs l'une de ses inventions : elle lui a permis de démarrer une nouvell...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Les points de la Destruction",
+          "description": "Frappe le sol avec les Poings d’Acier, en libérant une explosion puissante qui inflige Attaque *168%. de dégâts à la cible et réduit sa Vitesse d’Attaque de 50% pour 4s."
+        },
+        {
+          "name": "Armure de puissance",
+          "description": "L'armure de Logan fournit une extraordinaire protection et a 16%. de chance d’augmenter la Défense de 20%. pendant 2s lorsqu’il est attaqué (cumulable 5x max)."
+        },
+        {
+          "name": "Frappe tempête",
+          "description": "Exécute un puissant coup de poing accompagné d’un vent glacial et violent, qui inflige Attaque *112%. de dégâts aux cibles dans une zone conique et 30 % de chance d’étourdir les cibles pendant 1s."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Frappe du Lion",
+          "description": "Logan impressionne ses adversaires avec sa présence redoutable, réduisant l'attaque de toutes les troupes ennemies de 20%."
+        },
+        {
+          "name": "Intimidation du Lion",
+          "description": "Tel un lion féroce, Logan intimide ses adversaires avec férocité, réduisant les dégâts subis par toutes les troupes de 20%."
+        },
+        {
+          "name": "Motivation du Chef",
+          "description": "En tant que Leader-né, Logan motive tout le monde, augmentant la Santé de toutes les troupes de 25%."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/logan-2/"
+  },
+  {
+    "id": "lumakbokan",
+    "name": "Lumak Bokan",
+    "rarity": "Épique",
+    "role": "Lancier",
+    "generation": "",
+    "description": "Lumak Bokan est un redoutable guerrier originaire d'une ancienne tribu de la Vallée d'Émeraude. Entourée de montagnes verdoyantes, sa terre natale était un paradis caché, épargné par la Toundra glaciale. Pendant des générations, son peuple a vécu en harmonie avec la terre, jusqu'à ce que le gel commence à s'installer. Lorsque les Phaétons sont arrivés sans invitation, la vie animée de la vallée a commencé à décliner. La tribu savait que le \"cœur\" de la terre avait été souillé, permettant au froid de prendre racine. Déterminé à sauver le foyer qu'il aimait, Lumak entreprit un voyage pour trouver un moyen de guérir la terre. Le père de Lumak était un guerrier légendaire, et cet héritage perdur...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Secousse",
+          "description": "Lumak Bokan pousse un cri de guerre menaçant, réduisant l'attaque de 5% pour toutes les troupes ennemies pendant 2s."
+        },
+        {
+          "name": "Boost répété",
+          "description": "En plus d'intimider les ennemis, le cri de guerre de Lumak Bokan revigore les alliés. En lançant Secousse, augmente son attaque et celle des troupes alliées proches de 35% pendant 2s."
+        },
+        {
+          "name": "Agilité dans la jungle",
+          "description": "Des années de combat dans les montagnes et jungles ont permis à Lumak Bokan d'acquérir une grande agilité, augmentant la vitesse d'attaque de 30%."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Tromperie tactique",
+          "description": "Grâce à l'expertise de Lumak Bokan en tactique de guérilla, les dégâts infligés de toutes les troupes ennemis sont réduits de 20%. Guerrier Émeraude Lumak Bokan transmet aux soldats les techniques traditionnelles de son peuple, ce qui augmente la Vitesse de Marche en Chasse de 100%.."
+        },
+        {
+          "name": "Guerrier Émeraude",
+          "description": "Lumak Bokan transmet aux soldats les techniques traditionnelles de son peuple, ce qui augmente la Vitesse de Marche en Chasse de 100%.."
+        },
+        {
+          "name": "Conseils de Greg",
+          "description": "Loading ... TÉLÉCHARGER LE JEU NOS MÉDIAS CONTRIBUTEURS Luna Edited 1 times Lux Edited 1 times S07 Edited 1 times"
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/lumak-bokan-3/"
+  },
+  {
+    "id": "lynn",
+    "name": "Lynn",
+    "rarity": "Légendaire",
+    "role": "Tireur",
+    "generation": "S4",
+    "description": "Qu’elle joue d’un instrument ou qu’elle récite un poème, les spectacles de Lynn sont toujours passionnants. En tant que barde, elle se rend de ville en ville pour partager son sombre passé aux quatre coins de la Banquise, dans l’espoir de remonter le moral des gens. En plus de réciter des poèmes et de jouer d’instruments de musique, Lynn excelle au combat. Son instrument, la « Larme d’Aira », a été modifié à partir d’une arme, de sorte qu’il puisse être utilisé pour jouer de la musique et se battre. Lors d’une de ses représentations, un groupe de bandits a fait irruption dans la taverne, laissant tout le monde surpris et confus. C’est Lynn qui les a repoussés toute seule, entre musique et co...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Hymne de Sidrak",
+          "description": "Un chant de guerre pour motiver les Troupes qui dissipe tous les débuffs (Gel, Étourdissement, etc.) infligés aux Troupes alliées et augmente leur Attaque de 7% pendant 5s durant lesquelles elles seront immunisées contre tous les débuffs."
+        },
+        {
+          "name": "Final Létal",
+          "description": "Saisis l’occasion de tirer une balle avec un puissant pouvoir de percée, infligeant Attaque*300% de dégâts aux ennemis sur son passage."
+        },
+        {
+          "name": "Mélodie Dissonante",
+          "description": "Lynn trouble l’adversaire avec un air étrange et mystérieux, réduisant la vitesse d’attaque de 3% et les effets de soins de 60% des troupes ennemies."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Chant du Lion",
+          "description": "Lynn motive nos troupes avec un rythme entraînant et donne 40 % de chances d’augmenter les dégâts infligés de 50% pour toutes les troupes."
+        },
+        {
+          "name": "Ballade Mélancolique",
+          "description": "Lynn démoralise les ennemis avec un morceau mélancolique, en réduisant les dégâts infligés de 20% pour toutes les troupes ennemies."
+        },
+        {
+          "name": "Cadence Oonaï",
+          "description": "Lynn utilise le pouvoir de la musique pour élever le morale des troupes, augmentant l'attaque de ses Tireurs de 5% toutes les 3 attaques. Cumulable et dure jusqu'à la fin du combat."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/lynn-2/"
+  },
+  {
+    "id": "magnus",
+    "name": "Magnus",
+    "rarity": "Légendaire",
+    "role": "Infanterie",
+    "generation": "S7",
+    "description": "Magnus est l’un des rares héros à avoir tué des dragons de glace à mains nues, dompté l’effroyable Bête des Abysses et repoussé à lui seul une légion entière, muni d’un simple pistolet et de trois chaussettes remplies de boue. Lisez tout à ce sujet dans l’autobiographie à succès de Magnus intitulé « Les aventures de Magnus le Magnifique », qui serait, semble-t-il, « basée sur des faits réels ». En effet, Magnus est plus une sorte de mythe qu’un homme qui existe bel et bien aux yeux des plus jeunes. De plus, Magnus n’a pas encore confirmé quels événements de son récit se sont réellement produits. En revanche, le célèbre explorateur Bahiti a, à plusieurs reprises, qualifié publiquement les aff...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Fureur Givrée",
+          "description": "Magnus fait tournoyer deux haches, incitant les ennemis proches à attaquer tout en leur infligeant Attaque*60/66/72/78/84% de dégâts toutes les 0.5 secondes pendant 3 secondes."
+        },
+        {
+          "name": "Tomahawk Venteux",
+          "description": "Magnus cible un héros d’un lancer de hache dévastateur, rouvrant d’anciennes blessures qui infligent Attaque*50/55/60/65/70% de dégâts bonus pendant 3 secondes en plus de l’Attaque*100/110/120/130/140% de dégâts initiaux."
+        },
+        {
+          "name": "Scission",
+          "description": "Les attaques normales de Magnus ont 30 % de chances de briser l’armure de l’adversaire, ce qui inflige Attaque*50/55/60/65/70% de dégâts bonus tout en réduisant la Défense de 5/10/15/20/25% pendant 2 secondes."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Rapace",
+          "description": "Magnus réveille brutalement ses troupes, augmentant leur Attaque de 5/10/15/20/25%."
+        },
+        {
+          "name": "Phalange Ferreuse",
+          "description": "Magnus étant le maître des formations en ordre serré, l’Infanterie sous son commandement a 40 % de chances de gagner 10/20/30/40/50% de Défense pendant 1 tour lorsqu’elle attaque."
+        },
+        {
+          "name": "Homme de Glace",
+          "description": "Les compétences d’aventurier intrépide de Magnus offrent 2/4/6/8/10% de réduction des dégâts contre l’Infanterie alliée tout en augmentant les dégâts des Tireurs alliés de 2/4/6/8/10%."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/magnus-2/"
+  },
+  {
+    "id": "mia",
+    "name": "Mia",
+    "rarity": "Légendaire",
+    "role": "Lancier",
+    "generation": "S3",
+    "description": "L'un des meilleurs moments de la semaine en Ville doit être l'arrivée de la célèbre caravane de Mia, toujours accueillie par des enfants impatients de voir les nouveaux spectacles que les artistes de Mia ont préparé. Il peut aussi y avoir des marchandises d'une valeur exceptionnelle pour les clients les plus exigeants. Ses spectacles sont légendaires : ils mettent en scène des hommes forts, des illusionnistes et des ninjas qui maîtrisent l’art de la disparition venus de contrées lointaines. Mais c'est leur cheffe Mia, dans le rôle d'une devineresse, qui capte l'attention du public. Sa magie lui permettrait de voir le passé, le présent et le futur d'une personne. C'est une compétence que Mia ...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Destin Final",
+          "description": "Mia lance une carte de tarot sur les ennemis, infligeant Attaque*378%. de dégâts et peut soit réduire l’Attaque de la cible de 20 % pendant 2s, soit l’étourdir pendant 1,5s."
+        },
+        {
+          "name": "Mauvaise Protection",
+          "description": "Mia maudit un ennemi, infligeant des dégâts fluctuants en fonction d’une « valeur de base » de l’Attaque de Mia *570%. Les dégâts finaux infligés seront un nombre aléatoire allant de 5 à 600 % de la « valeur de base »."
+        },
+        {
+          "name": "Gardien du Destin",
+          "description": "Mia protège le héros ayant le moins de Santé et restaure la Santé du Héros en fonction d’une « valeur de base » de l’Attaque de Mia*140%. La Santé finale restaurée sera un nombre aléatoire allant de 5 à 400 % de la « valeur de base »."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Revers de Fortune",
+          "description": "Donne à l'attaque de toutes les troupes 50 % de chances de maudire la cible et augmentant leurs dégâts reçus de 50%."
+        },
+        {
+          "name": "Porte-Bonheur",
+          "description": "Mia porte chance aux Troupes, accordant 50 % de chances de booster l'Attaque des Troupes de 50%."
+        },
+        {
+          "name": "Décryptage du Rituel",
+          "description": "Mia devine les dangers potentiels avant le combat pour avoir 40 % de chances de réduire les dégâts reçus de 50% pour toutes les troupes."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/mia-2/"
+  },
+  {
+    "id": "molly",
+    "name": "Molly",
+    "rarity": "Légendaire",
+    "role": "Lancier",
+    "generation": "S1",
+    "description": "La plupart des survivants détestent l'hiver permanent, mais l'attitude de Molly est tout à fait unique. Elle semble apprécier le paysage hivernal, sa faune et sa flore. Après tout, elle peut faire des batailles de boules de neige, des courses de bobsleigh et construire un bonhomme de neige quand elle veut. Mais surtout, Molly n’a rien connu d’autre que le monde enneigé.En fait, on ne sait pas grand-chose de sa vie avant l'Alliance de l'Aube. Bahiti a trouvé Molly lors d'une opération de maintien de la paix contre une forteresse de Phaéton. Le plus incroyable dans cette histoire, c'est que Bahiti affirme que l'instinct de combat de Molly a été déterminant dans l'évasion de l'équipe envoyée au...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Méga Boule de Neige",
+          "description": "Molly lance une Méga Boule de Neige qui s’écrase en infligeant Attaque*252% de Dégâts de Zone d’Effet et un Gel de 1,5s."
+        },
+        {
+          "name": "Embuscade Givrée",
+          "description": "Molly tend une embuscade à l’ennemi grâce à ses capacités de camouflage, infligeant Attaque*210% de dégâts."
+        },
+        {
+          "name": "Ténacité de la Jeunesse",
+          "description": "Molly aime les défis : elle gagne +60% de Vitesse d’Attaque en dessous de 50 % de Santé."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Grâce de la Neige",
+          "description": "Molly provoque une avalanche qui réduit la visibilité des ennemis, avec 40% de chances de diminuer les dégâts reçus par toutes les troupes de 50%."
+        },
+        {
+          "name": "Territoire de Glace",
+          "description": "C'est dans la neige que les talents de Molly se révèlent le mieux. Elle octroie aux Attaques des Troupes 50 % de chances d’infliger +50% de dégâts."
+        },
+        {
+          "name": "Rage Juvénile",
+          "description": "Il n’y a rien de tel qu’une Molly en colère. Toutes les Troupes alliées infligent +25% de dégâts."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/molly-3/"
+  },
+  {
+    "id": "natalia",
+    "name": "Natalia",
+    "rarity": "Légendaire",
+    "role": "Infanterie",
+    "generation": "S1",
+    "description": "« Natalia connaît les noms scientifiques et communs de chaque espèce de faune ou de flore ». C'est ainsi que Bahiti voit Natalia, la jeune prodige. Natalia possède des connaissances bien au-delà de son âge : elle a étudié l'écologie, la géologie et l'astronomie. Mais la capacité la plus extraordinaire de Natalia est de communiquer avec les animaux sauvages et de se lier d'amitié avec eux. Elle est aussi une bonne camarade pour les survivants, même si elle a tendance à parler sans arrêt de sujets qui l'intéressent. Natalia était toute petite lorsqu'elle a rencontré le grizzly Kasia. L'ourson avait été séparé de sa famille et n'aurait pas survécu seul dans la nature. Natalia et son père ont re...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Charge Sauvage",
+          "description": "L'ourse de Natalia frappe violemment le sol, renversant les ennemis à portée en les étourdissants pendant 1s, le tout en infligeant Attaque*224% de Dégâts de Zone d’Effet."
+        },
+        {
+          "name": "Fouet",
+          "description": "Natalia brandit son fouet contre une cible pour infliger Attaque*210% de dégâts."
+        },
+        {
+          "name": "Riposte Enragé",
+          "description": "Seul un idiot oserait énerver Natalia ou son compagnon à fourrure. Natalia a 10 % de chances de bénéficier d’un boost de +12% d’Attaque pendant 3s lorsqu’elle subit des dégâts (cumulable 5x max)."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Protection Sauvage",
+          "description": "Natalia ordonne aux bêtes de protéger tes troupes, ce qui donne 40% de chances de réduire les dégâts reçus par toutes les troupes de 50%."
+        },
+        {
+          "name": "Reine de la Nature",
+          "description": "Natalia est une meneuse-née, augmentant l'attaque de 25% pour toutes les troupes."
+        },
+        {
+          "name": "L'appel de la Nature",
+          "description": "Le lien inexpliqué de Natalia avec la nature lui permet de rallier les animaux sauvages en augmentant les dégâts infligés de 25% pour toutes les troupes."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/natalia-2/"
+  },
+  {
+    "id": "nora",
+    "name": "Nora",
+    "rarity": "Légendaire",
+    "role": "Lancier",
+    "generation": "S4",
+    "description": "Les trois qualités qui définissent Nora sont son courage, son commandement et son identité en tant qu’une des rares Chefs exceptionnels de l’Alliance de l’Aube. Nora et sa brigade mécanique légère pénètrent souvent en profondeur dans le territoire ennemi à la vitesse de l’éclair, entreprenant des missions de reconnaissance, des frappes et des opérations de sauvetage. Entre son intelligence tactique, son timing sur le champ de bataille et son expertise en matière d’armement, Nora est un véritable cauchemar pour Phaéton. Son sang-froid et sa prise de décision impressionnent les soldats les plus aguerris, même face à des obstacles quasi insurmontables. La seule chose qui puisse perturber sa dét...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Barrage",
+          "description": "Nora déclenche une cascade de 5 grenades contre des cibles aléatoires (Héros en premier), infligeant une Attaque*84% Dégâts de Zone d'effet."
+        },
+        {
+          "name": "Grenade Assouridssante",
+          "description": "Norah lance une grenade assourdissante, qui inflige une Attaque*70% de dégâts et étourdit la cible pendant 1,5s."
+        },
+        {
+          "name": "Cri de la Valkyrie",
+          "description": "Nora attaque l'ennemi, boostant l'Attaque de toutes les troupes de 5%"
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Armes Combinées",
+          "description": "Norah est bien entraînée à la tactique des armes combinées, réduisant les dégâts reçus de 15% et boostant les dégâts infligés par l'Infanterie et les Tireurs de 15%"
+        },
+        {
+          "name": "Frappe Furtive",
+          "description": "Norah a l'œil pour repérer les faiblesses, ce qui donne 20 % de chances à ses Lanciers d'infliger 100% de dégâts supplémentaires à tous les ennemis lors d'une attaque."
+        },
+        {
+          "name": "Elan",
+          "description": "Nora motive ses troupes, augmentant les dégâts infligés par toutes les troupes de 25%, et réduisant les dégâts reçus de 25% toutes les 5 attaques des lanciers pendant 2 tours."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/nora/"
+  },
+  {
+    "id": "patrick",
+    "name": "Patrick",
+    "rarity": "Épique",
+    "role": "Lancier",
+    "generation": "S0",
+    "description": "« Le monde est recouvert de glace, et alors ? Au moins, nous pouvons nous réchauffer avec de bons plats ! » - Patrick. Le Chef Cuisinier Patrick du Château Solaire a toujours pensé qu’un bon repas pouvait remonter le moral. Il a passé la majeure partie de sa vie à développer, rechercher et cuisiner les meilleurs plats du monde. Il a gagné la reconnaissance du Président et des nobles locaux de tous bords. La vie de Patrick a été bouleversée par l'effondrement de la Famille Royale Solaris. Bien qu'il ne soit plus le Chef Cuisinier, la vie doit continuer. Dans les Villes, il n'a plus accès au garde-manger royal et doit se débrouiller pour trouver des ingrédients et des condiments. Beaucoup font...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Barbecue Royal",
+          "description": "Patrick prépare un bon festin somptueux, restaurant la Santé égale à l'Attaque*280% de toutes les troupes et augmente l'attaque de 7% pour toutes les troupes pendant 4s."
+        },
+        {
+          "name": "Lard épais",
+          "description": "Le lard protecteur de Patrick réduit les dégâts subis de 30%."
+        },
+        {
+          "name": "Encas d'urgence",
+          "description": "Les collations régulières de Patrick redonnent une partie de Santé égale à Attaque *70% toutes les 5s."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Superaliments",
+          "description": "Les créations culinaires de Patrick revigorent nos troupes, augmentant la Santé de 25% pour toutes les troupes. Booster Calorique Les repas gastronomiques de Patrick motivent et libèrent le potentiel de nos soldats, augmentant l'Attaque de 25% pour toutes les troupes."
+        },
+        {
+          "name": "Booster Calorique",
+          "description": "Les repas gastronomiques de Patrick motivent et libèrent le potentiel de nos soldats, augmentant l'Attaque de 25% pour toutes les troupes."
+        },
+        {
+          "name": "Conseils de Greg",
+          "description": "Loading ... TÉLÉCHARGER LE JEU NOS MÉDIAS CONTRIBUTEURS flodu Edited 2 times Lux Edited 1 times"
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/patrick-2/"
+  },
+  {
+    "id": "philly",
+    "name": "Philly",
+    "rarity": "Légendaire",
+    "role": "Lancier",
+    "generation": "S2",
+    "description": "La vue d'une étrange femme masquée peut être troublante. À quoi ressemble-t-elle derrière ce masque à bec ? Ou bien ferait-il partie d'elle ? Les gens se sont toujours tenus à l'écart de la Dre. Philly pour cette raison, jusqu'à ce qu'une épidémie surgisse il y a plusieurs années. La maladie mortelle a frappé les Villes sans prévenir. Les Chefs ont désigné un village comme lieu de quarantaine pour toutes les personnes infectées. Mais, sans ressources appropriées, les habitants du village ont été pratiquement laissés à l'abandon. Alors que tout espoir était perdu pour les personnes abandonnées et malades, la Dre. Philly a choisi d'entrer dans le village à la recherche d'un remède. Et elle a r...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Premier Secours",
+          "description": "La formation médicale avancée de Philly restaure instantanément de la Santé égale à son Attaque *280% aux héros alliés."
+        },
+        {
+          "name": "Mains Réparatrice",
+          "description": "Experte en premiers soins à l’article de la mort, Philly restaure instantanément de la Santé égale à son Attaque *140% au héros allié le plus faible."
+        },
+        {
+          "name": "Lotion Paralysante",
+          "description": "Philly empoisonne la cible, invalidant l’ennemi pendant 1s tout en lui infligeant*196% de dégâts."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Tactiques de Vigueur",
+          "description": "Le remède secret de Philly renforce les soldats, augmentant l'Attaque de 15%et la Défense de 10% pour toutes les troupes."
+        },
+        {
+          "name": "Dose Stimulante",
+          "description": "Le bouillon légendaire de Philly redynamise la constitution de ses compagnons de guerre, octroyant aux Attaques des Troupes 25 % de chances d’infliger +200% de dégâts."
+        },
+        {
+          "name": "Coup Energisant",
+          "description": "Le coup spécial de Philly aide les troupes à mieux se concentrer, avec 40% de chances de réduire les dégâts reçus par toutes les troupes de 50%."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/philly-2/"
+  },
+  {
+    "id": "reina",
+    "name": "Reina",
+    "rarity": "Légendaire",
+    "role": "Lancier",
+    "generation": "S3",
+    "description": "Le groupe de marchands de Mia ne manque jamais de personnes aux capacités extraordinaires. Parmi elles, il y a Reina, une jeune femme étrangère. Elle ne sort pas du lot à première vue, mais elle est, selon quelques personnes seulement, une excellente jongleuse le jour et un maître du ninjutsu la nuit. Reina est une autre femme lorsqu’elle revêt sa tenue de ninja. Ne laissant aucune trace lors de ses déplacements, elle sait se fondre dans le décor et se faufiler. Sa cible peut à peine remarquer sa présence, même si elle est à proximité. Grâce à cette habileté, Reina a recueilli de nombreuses informations cruciales pour Mia. L’assassinat est sans aucun doute la meilleure compétence de Reina. Q...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Attaque Fantôme",
+          "description": "Reina produit une illusion pour tendre un piège aux ennemis par derrière, infligeant Attaque*420% de Dégâts de Zone d’Effet."
+        },
+        {
+          "name": "Technique de Disparition",
+          "description": "Reina a 25% de chances de rendre un ennemi confus avec Illusion et d’esquiver les dégâts lorsqu’elle reçoit une Attaque Normale."
+        },
+        {
+          "name": "Poison du Démon",
+          "description": "Reina inflige Illusion aux cibles ennemies (héros en premier), infligeant des dégâts égaux à Attaque*140% et les immobilisent pendant 1.5s."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Instinct de l'Assassin",
+          "description": "Reina attaque efficacement en se concentrant sur les faiblesses des ennemis, augmentant les dégâts d'attaque normale de 30% pour toutes les troupes."
+        },
+        {
+          "name": "Jive Rapide",
+          "description": "Reina utilise ses excellentes compétences de commandement, accordant à toutes les troupes 20% de chances d’esquiver les attaques normales."
+        },
+        {
+          "name": "Lame de l'Ombre",
+          "description": "Grâce aux tactiques astucieuses de Reina, ses Lanciers ont 25 % de chances d’effectuer une attaque supplémentaire et d’infliger 200% de dégâts."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/7515/"
+  },
+  {
+    "id": "renee",
+    "name": "Renée",
+    "rarity": "Légendaire",
+    "role": "Lancier",
+    "generation": "S5",
+    "description": "La caravane errante attire l’attention partout où elle passe. La divination de Mia hypnotise les adultes, et Renée la clown est la préférée des enfants avec ses jongleries et ses tours de magie. Renée préfère également passer du temps avec les enfants. Bien que Renée ait un esprit aux pensées bien trop rapides pour que les gens puissent les suivre, elle a une personnalité incroyablement accessible et peut facilement inciter les gens à s’ouvrir à elle. De plus, ses performances semblent également avoir le don de guérir l’âme et elles redonnent de la joie aux âmes sombres et meurtries. Cependant, comme les autres membres de la caravane, Renée a aussi ses propres secrets. Personne ne sait quel ...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Nuage Illusoire",
+          "description": "La boule colorée de Renée explose et libère un étrange nuage, infligeant Attaque *140% de Dégâts de Zone d’Effet aux ennemis en les rendant confus pendant 1s. Les ennemis confus attaquent toutes les cibles environnantes."
+        },
+        {
+          "name": "Peinture Stellaire",
+          "description": "Renée lance de la peinture de rêve, infligeant Attaque *70% de dégâts aux cibles tout en plaçant une Marque Stellaire qui augmente les dégâts subis par la cible de 6% pendant 4s."
+        },
+        {
+          "name": "Vision Onirique",
+          "description": "Les cibles de Renée avec une Marque Stellaire ne peuvent pas échapper à sa détection, augmentant son Attaque de 24%, ainsi que les dégâts infligés aux cibles marquées de 12%."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Sentier Cauchemardesque",
+          "description": "Renée se bat toujours de manière incroyable. Ses Lanciers peuvent placer des Marques Stellaires sur leurs cibles tous les deux tours, infligeant 200% de dégâts supplémentaires des Lanciers une fois au tour suivant. Les Marques Stellaires durent 1 tour."
+        },
+        {
+          "name": "Attrape-Rêve",
+          "description": "Les Marques Stellaires de Renée mettent en évidence les vulnérabilités de l’ennemi, augmentant les dégâts infligés par ses Lanciers de 150%. sur les cibles marquées."
+        },
+        {
+          "name": "Tranche-Rêve",
+          "description": "Les Marques Stellaires de Renée révèlent les faiblesses de l’ennemi, augmentant les dégâts infligés aux cibles marquées de 75% par toutes les troupes."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/renee-2/"
+  },
+  {
+    "id": "rufus",
+    "name": "Rufus",
+    "rarity": "Légendaire",
+    "role": "Tireur",
+    "generation": "S9",
+    "description": "L’ancien royaume tenait encore debout quand Rufus était plus jeune. À cette époque, les aristocrates vivaient de manière extravagante, tandis que les gens du peuple mourraient de faim et de froid. Face à une telle injustice, certains choisissaient de s’en accommoder, tandis que d’autres se révoltaient, et Rufus faisait partie de ces derniers. Après la chute de l’ancien royaume, Rufus est devenu le chef d’un groupe de mercenaires. Ayant souffert de l’oppression et animé d’un grand sens de la justice, il n’a jamais traité le peuple avec violence comme certains de ses pairs. C’est cette qualité qui a attiré des guerriers honorables tels que Gina, qui a choisi de le rejoindre et de devenir l’un ...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Impact Stellaire",
+          "description": "Rufus lance des grenades qui bombardent le sol tels des météores, ce qui inflige Attaque*200/220/240/260/280% de dégâts de Zone. Les grenades embrasent le sol, infligeant Attaque*20/22.5/25/27.5/30% aux cibles à portée toutes les 0,5s pendant 2s."
+        },
+        {
+          "name": "Explosion d'Eclats",
+          "description": "Rufus tire des balles explosives, qui infligent Attaque*100/110/120/130/140% de dégâts à la cible. Les éclats infligent Attaque*50/55/60/65/70% de dégâts aux ennemis proches."
+        },
+        {
+          "name": "Escès de Fureur",
+          "description": "Rufus se transforme en une présence imparable sur le champ de bataille, ce qui augmente son Taux de Coup Crit. de 10/13/16/20%."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Régiment des Enfers",
+          "description": "Rufus commande audacieusement ses troupes et en fait des flammes ardentes sur le terrain, ce qui augmenta leur Attaque de 5/10/15/20/25%."
+        },
+        {
+          "name": "Ecrasement d'Armure",
+          "description": "Rufus équipe ses Tireurs de balles perforantes, ce qui augmente les dégâts infligés par ses Infanteries de 12/24/36/48/50% par attaque et les dégâts subis par la cible de 5/10/15/20/25% pendant 1 tour."
+        },
+        {
+          "name": "Tremblement Violent",
+          "description": "Le style de combat agressif de Rufus donne aux troupes 20 % de chances d’intimider les ennemis, ce qui réduit leur Létalité de 10/20/30/40/50% pendant 2 tours."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/rufus-2/"
+  },
+  {
+    "id": "seoyoon",
+    "name": "Seo-Yoon",
+    "rarity": "Épique",
+    "role": "Tireur",
+    "generation": "S0",
+    "description": "Seo-yoon a toujours cru dans le pouvoir transformateur de la musique. Celle-ci, comme toutes les autres formes d’art et de divertissement, s’est faite rare dans ce nouveau monde de glace. C’est pourquoi Seo-yoon et sa joyeuse bande de ménestrels (comme ils sont parfois appelés) sont toujours accueillis à bras ouverts dans toutes les colonies où ils passent, tel un écho des musiciens itinérants de l’ancien monde. Et partout les suivent la joie, les éclats de rire, la danse et la chanson. À première vue, Seo-yoon semble avoir un esprit raffiné, et être l’âme la plus douce et humble qui soit. Seuls les plus observateurs perçoivent le courage et la détermination d’acier qui sommeillent en elle. ...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Battement Valeureux",
+          "description": "Seo-yoon remonte le moral de l'armée grâce à des battements de tambour vivifiants, augmentant l'attaque de tous les héros et de toutes les troupes de 3,5% et la vitesse d'attaque de 4,5% pendant 4s."
+        },
+        {
+          "name": "Mille Coup",
+          "description": "Seo-yoon vise le point faible de l'ennemi et lance la baguette à pleine puissance, infligeant une attaque* de *210% de dégâts."
+        },
+        {
+          "name": "Pulsation de Gale",
+          "description": "Seo-yoon danse en rythme, affûtant son assaut. Toutes les 3 attaques de base, augmente la vitesse d'attaque de 5%. Dure jusqu'à la fin du combat."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Frappe de Ralliement",
+          "description": "Seo-yoon frappe le tambour de guerre pour booster le moral, augmentant l'attaque de 25% pour toutes les troupes. Dance Douce Seo-yoon soigne les troupes blessées grâce à la médecine traditionnelle, augmentant la vitesse de soin de l'Infirmerie de 50%."
+        },
+        {
+          "name": "Dance Douce",
+          "description": "Seo-yoon soigne les troupes blessées grâce à la médecine traditionnelle, augmentant la vitesse de soin de l'Infirmerie de 50%."
+        },
+        {
+          "name": "Conseils de Greg",
+          "description": "Loading ... TÉLÉCHARGER LE JEU NOS MÉDIAS CONTRIBUTEURS flodu Edited 1 times Lux Edited 1 times"
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/seo-yoon-2/"
+  },
+  {
+    "id": "serguei",
+    "name": "Sergueï",
+    "rarity": "Épique",
+    "role": "Infanterie",
+    "generation": "",
+    "description": "Sergey est un vétéran expérimenté et un vainqueur distingué de nombreux engagements. Le courage de l'inébranlable vétéran s'accompagne d'une volonté de fer en dehors du terrain. Avec son expertise militaire, il est un atout inestimables pour l'Alliance de l'Aube. Sergueï et son groupe sont souvent la seule force qui se dresse entre une ville et les menaces mortelles de cette terre gelée. Tout le monde sait que Sergueï a été, à un moment donné, condamné à mort pour des « crimes impardonnables » en tant que capitaine supérieur de la Garde Royale de Solaris. Cependant; on ne sait pas quel crime aurait pu mériter la mort pour cet éminent militaire distingué, ni comment il a échappé à sa sentence...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Coup de Bouclier",
+          "description": "Sergueï donne un gros coup de bouclier à un ennemi, le faisant reculer tout en infligeant Attaque *280% de Dégâts de Zone d'Effet."
+        },
+        {
+          "name": "Défense Commune",
+          "description": "Sergueï peut préparer de solides clôtures de sécurité, augmentant la Défense de tous les héros alliés de 15%"
+        },
+        {
+          "name": "Bouclier Bloqueur",
+          "description": "Sergueï échange son bouclier contre un modèle amélioré, réduisant les dégâts subis de 30%."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Avantage du Défenseur",
+          "description": "Sergueï et ses brillants techniques de combat rapproché protègent les Troupes alliées en réduisant les dégâts subis de 20% Affaiblissement La présence de Sergueï sur le terrain réduit l'Attaque des Troupes ennemies de 20%"
+        },
+        {
+          "name": "Affaiblissement",
+          "description": "La présence de Sergueï sur le terrain réduit l'Attaque des Troupes ennemies de 20%"
+        },
+        {
+          "name": "Conseils de Greg",
+          "description": "Loading ... TÉLÉCHARGER LE JEU NOS MÉDIAS CONTRIBUTEURS flodu Edited 3 times Lux Edited 1 times"
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/serguei/"
+  },
+  {
+    "id": "smith",
+    "name": "Smith",
+    "rarity": "Rare",
+    "role": "Infanterie",
+    "generation": "S0",
+    "description": "Smith semble être un homme discret qui gère une forge dans une ville ordinaire. Sa réputation de forger les meilleures armes lui a valu des clients de toutes les contrées sauvages. Smith propose également des armes personnalisées parfaitement adaptées (qu'il s'agisse de fusils ou d'épées) si les clients y mettent le prix. Certains disent que Smith lui-même est un expert en arts martiaux, d'où sa connaissance précise du poids, de la longueur, du centre de gravité et d'autres spécifications requises pour fabriquer l'arme parfaite. En tout cas, les fauteurs de troubles avisés savent qu’il ne faut pas contrarier cet humble forgeron. Smith préfère fabriquer des armes de mêlée plutôt que des armes...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Brûlure du Marteau",
+          "description": "Smith balance son marteau en avant dans un arc de cercle dévastateur, infligeant Attaque 280% de dégâts. Amélioration d'Armure Smith améliore son armure pour réduire les dégâts subis de 30%."
+        },
+        {
+          "name": "Amélioration d'Armure",
+          "description": "Smith améliore son armure pour réduire les dégâts subis de 30%."
+        },
+        {
+          "name": "Fer Poli",
+          "description": "La passion contagieuse de Smith pour l'artisanat a augmenté la Production de la Mine de Fer de la ville de 25%. Savoir-Faire Smith a un sixième sens lorsqu'on parle de fer. +25% pour la Vitesse de Collecte du Fer sur la carte."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Savoir-Faire",
+          "description": "Smith a un sixième sens lorsqu'on parle de fer. +25% pour la Vitesse de Collecte du Fer sur la carte."
+        },
+        {
+          "name": "Conseils de Greg",
+          "description": "Loading ... TÉLÉCHARGER LE JEU NOS MÉDIAS CONTRIBUTEURS flodu Edited 2 times Lux Edited 1 times"
+        },
+        {
+          "name": "CONTRIBUTEURS",
+          "description": "flodu Edited 2 times Lux Edited 1 times"
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/smith-2/"
+  },
+  {
+    "id": "sonya",
+    "name": "Sonya",
+    "rarity": "Légendaire",
+    "role": "Lancier",
+    "generation": "S6",
+    "description": "Sonya est l’ingénieur en chef du Neptune, un sous-marin. Bien qu’elle n’ait rejoint l’équipage que depuis quelques années, elle a su s’imposer comme une reine dans le sous-marin. Grâce à ses compétences exceptionnelles, le navire délabré ne connaît pas les pannes fréquentes. Tout comme le capitaine, Sonya souhaite ardemment trouver la « Nation Engloutie », mais seulement pour son trésor. Certains s’étonnent qu’elle croie à cette légende urbaine, tant elle est rationnelle et sage. En réalité, avant même de rejoindre le Neptune, Sonya avait déjà recueilli des indices menant à la nation sous-marine dans diverses ruines antiques à travers le monde. Grâce à sa sagesse et au navire d’Hendrik, elle...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Grand Froid",
+          "description": "Sonya balance des jets cryogéniques, gelant la cible pendant 1,5s tout en infligeant Attaque*220%/240%/260%/280%/300% de Dégâts de Zone d’effet à la cible et aux ennemis proches."
+        },
+        {
+          "name": "Bombe Givrée",
+          "description": "Sonya lance une bombe givrée qui inflige Attaque*100%/110%/120%/130%/140%/150% à un ennemi tout en réduisant la Vitesse d’Attaque des ennemis proches de 50 % pendant 3 s."
+        },
+        {
+          "name": "Avide d’Argent",
+          "description": "L’amour inconditionnel de Sonya pour les primes la propulse dans une frénésie sur le champ de bataille, augmentant son Attaque de 10%/20%/30%/40%/50%."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Chasseur de Trésor",
+          "description": "« Tout le monde aura sa part quand on aura trouvé le légendaire trésor de l’océan ! » La promesse de Sonya inspire tout le monde, ce qui augmente les Dégâts des troupes de 4%/8%/12%/16%/20%."
+        },
+        {
+          "name": "Prime Tentante",
+          "description": "Sonya motive ses troupes avec une prime. Ses Lanciers infligent %{n1} % de dégâts bonus toutes les 2 attaques et l’Attaque des troupes augmente de 5%/10%/15%/20%/25% pendant 1 tour."
+        },
+        {
+          "name": "Effet Torrentiel",
+          "description": "Les Lanciers de Sonya cherchent à lancer un raid surprise par tous les moyens. Ils infligent 50%/100%/150%/200%/250% de dégâts tous les 5 tours et étourdissent la cible pendant 1 tour."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/sonya-2/"
+  },
+  {
+    "id": "viveca",
+    "name": "Viveca",
+    "rarity": "Légendaire",
+    "role": "Tireur",
+    "generation": "",
+    "description": "Commandante de la Garde de Nuit, Viveca est une cheffe froide et sévère qui est également une tireuse d’élite d’exception. Elle consacre sa vie à contenir le désastre provoqué par le Fléau de la Lune Sanglante, à le confiner dans le domaine brumeux de la Ville Abandonnée, endroit qu’elle considérait autrefois comme son foyer, et elle ne reculera devant rien pour accomplir sa mission. Face aux créatures mutantes qui émergent de la brume, la plupart serait terrifié, car ces ennemis défient toute logique. Viveca, en revanche, les affronte sans la moindre hésitation, car elle connaît leurs points faibles. Sous son commandement, les membres de la Garde de Nuit ont également trouvé le courage d’af...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Final Nocturne",
+          "description": "Porte le coup de grâce avec des balles impitoyables ! Inflige Attaque*200%/220%/240%/260%/280% de dégâts à une seule cible et lui impose le statut Saignement, ce qui lui fait subir Attaque*7%/9%/11%/13%/15% de dégâts toutes les 0,5s pendant 2s."
+        },
+        {
+          "name": "Héritière des Ténèbres",
+          "description": "Viveca invoque un corbeau, marque une cible pendant 6/7/8/9/10s, durant laquelle la cible reçoit 5%/10%/15%/20%/25% de dégâts supplémentaires et devient la cible verrouillée des attaques normales de Viveca et sa compétence Final Nocturne."
+        },
+        {
+          "name": "Mélopée Glaciale",
+          "description": "Les chasses réussies renforcent la cheffe de la Garde de Nuit. Pour chaque héros ennemi vaincu, l’Attaque de Viveca augmente de 3%/6%/9%/12%/15% jusqu’à la fin du combat."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Légion du Crépuscule",
+          "description": "Applique les tactiques de la Garde de Nuit sur le champ de bataille. Augmente l’attaque des troupes alliées de 5%/10%/15%/20%/25%."
+        },
+        {
+          "name": "Monde Obscur",
+          "description": "Les Tireurs de Viveca tirent des leçons de leurs combats contre les ténèbres, ce qui permet de repérer les points faibles de l’ennemi. Les attaques ont 20 % de chances d’infliger 20%/40%/60%/80%/100% de dégâts supplémentaires aux troupes ennemies."
+        },
+        {
+          "name": "Enfants de la Brume",
+          "description": "Les formations et tactiques de la Garde de Nuit offrent un équilibre entre attaque et défense. Réduit les dégâts subis par l’Infanterie alliée de 2%/4%/6%/8%/10% et augmente les dégâts infligés par les Tireurs alliés de 2%/4%/6%/8%/10%."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/viveca-3/"
+  },
+  {
+    "id": "vulcain",
+    "name": "Vulcain",
+    "rarity": "Légendaire",
+    "role": "Tireur",
+    "generation": "",
+    "description": "Vulcain est un homme dur au visage sinistre. Il a la langue bien pendue, un regard froid, un mauvais caractère et des humeurs qui le sont tout autant. Vulcain est un dur à cuire, et il se doit de l’être. En tant que chef d’une Ville Souterraine où la survie est un combat quotidien, Vulcain doit incarner l’idéal d’un dirigeant à la fois terrifiant sans être injuste, rusé sans être paranoïaque, et violent, mais seulement envers ses ennemis. Certains le qualifient de tyran et rêvent des rois des temps meilleurs. Mais même si l’on peut rêver d’un dirigeant au cœur tendre, la Ville de Vulcain ne connaît pratiquement pas de criminalité et elle est épargnée par le chaos et les famines qui sévissent...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Flèches de Siège",
+          "description": "Vulcain détruit une Barricade avec trois flèches. Inflige Attaque*200%/220%/240%/260%/280% de dégâts tout en appliquant Saignement. Saignement : inflige Attaque*10 % de dégâts toutes les 0,5s pendant 3s."
+        },
+        {
+          "name": "Enchaînées",
+          "description": "Vulcain cible un héros adverse à l’aide d’une fléchette qui inflige Attaque*100%/110%/120%/130%/140% de dégâts tout en immobilisant et en étourdissant la cible pendant 2s."
+        },
+        {
+          "name": "Feu de l’Espoir",
+          "description": "Vulcain transforme sa rage en résolution, ce qui augmente l’Attaque de ses Escortes de 10%/15%/20%/25%/30% et leur Défense de 10%/15%/20%/25%/30%."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Tempête Déchaînée",
+          "description": "Vulcain sait parfaitement comment terroriser et manipuler autrui, ce qui réduit de 4%/8%/12%/16%/20% l’Attaque des troupes ennemies."
+        },
+        {
+          "name": "Acier Perforant",
+          "description": "Il n’y a rien de tel que les lames que l’on trouve dans l’armurerie de Vulcain. Elles permettent aux troupes d’infliger 20%/40%/60%/80%/100% de dégâts bonus toutes les 5 attaques et elles augmentent de 5%/7.5%/10%/12.5%/15% les dégâts subis par la cible lors de la prochaine attaque."
+        },
+        {
+          "name": "Frappe Véritable",
+          "description": "Les flèches perforantes et modifiées de Vulcain réduisent de 12%/24%/36%/48%/60% la Défense de l’Infanterie et des Lanciers ennemis pendant 3 tours tout en augmentant de 12%/24%/36%/48%/60% l’Attaque de nos Tireurs pendant 1 tour."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/vulcain/"
+  },
+  {
+    "id": "wayne",
+    "name": "Wayne",
+    "rarity": "Légendaire",
+    "role": "Tireur",
+    "generation": "S5",
+    "description": "Wayne est toujours resté discret en tant que chasseur de primes, et il est aussi compétent qu’expérimenté. Il accomplit toujours ses missions avec précision et efficacité telle une machine et ne parle jamais pour ne rien dire. C’est un excellent tireur d’élite doté de réflexes aiguisés, ce qui en fait l’un des meilleurs tireurs sur la banquise. Selon Bahiti, Wayne peut tirer rapidement à 100 pas et toucher plusieurs pièces lancées en succession rapide. Cependant, il préfère affronter ses adversaires avec son Boomerang Puissant modifié, qui est pour lui un outil plus efficace pour remettre les cibles « intactes » à son employeur. Parfois, il donne à sa « proie » combative et résistante une ch...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Retour d'Ouragan",
+          "description": "Wayne lance un boomerang, infligeant Attaque *100%/110%/120%/130%/140% de dégâts de zone d’effet aux ennemis en ligne droite. À son retour, inflige la même quantité de dégâts aux ennemis sur son passage."
+        },
+        {
+          "name": "Blitz Fantôme",
+          "description": "Wayne tire et fait feu en un clin d'œil. Chaque attaque normale a 15%/20%/25%/30%/35% de chance de déclencher une autre attaque normale."
+        },
+        {
+          "name": "Il est Midi !",
+          "description": "La visée précise de Wayne lui donne 3%/6%/9%/12%/15% de Taux de Coup Critique quand il inflige des dégâts."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Frappe de Tonnerre",
+          "description": "Le brillant plan de bataille de Wayne permet à toutes les troupes de lancer une attaque supplémentaire tous les 4 tours, infligeant 20%/40%/60%/80%/100% de dégâts."
+        },
+        {
+          "name": "Coup Rotatif",
+          "description": "Les stratagèmes de Wayne percent les défenses les plus solides. Sur certaines attaques, ses Tireurs infligent 8%/16%/24%/32%/40% de dégâts bonus aux Lanciers ennemis et 4%/8%/12%/16%/20% de dégâts bonus aux Tireurs ennemis."
+        },
+        {
+          "name": "Flotte",
+          "description": "Wayne veille à ce qu’aucun impair ne soit impuni grâce à son œil de lynx qui détectent les faiblesses, il accorde à l’attaque de toutes les troupes 5%/10%/15%/20%/25% de Taux de Coup Crit."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/wayne-2/"
+  },
+  {
+    "id": "wuming",
+    "name": "Wu Ming",
+    "rarity": "Légendaire",
+    "role": "Infanterie",
+    "generation": "S5",
+    "description": "Personne ne connaît son vrai nom, mais tout le monde connaît sa légende. En tant que guerrier qui parcourt le pays, « Wu Ming » s’est fait un nom en tant qu’artiste martial. Il a atteint le summum de la perfection dans ses compétences et n’a pas peur d’utiliser sa force pour aider les plus faibles. Sa galanterie lui a valu une excellente réputation, et avec son bâton de chasseur de dragon en main, il terrorise les bandits opportunistes qui errent dans la Toundra. Bien qu’il se soit habitué à la vie de vagabond, il reste temporairement dans les villes les plus pauvres pour apprendre aux Survivants à se protéger. Après tout, comme le dit un vieux dicton de sa lointaine ville natale : “Apprenez...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Barrière Cyclonique",
+          "description": "Wu Ming fait tournoyer son bâton à une vitesse fulgurante pour former une barrière inflexible, infligeant Attaque *100%/110%/120%/130%/140% de Dégâts de Zone d’Effet tout en étant invulnérable pendant 2s."
+        },
+        {
+          "name": "Clarté Intérieure",
+          "description": "Wu Ming trouve une clarté inégalée en faisant taire le chaos qui l’habite, augmentant l'Attaque de 8%/12%/16%/20%/24% et la Défense de 16%/24%/32%/40%/48% pendant 4s."
+        },
+        {
+          "name": "Impact à Distance",
+          "description": "Wu Ming perfectionne ses arts martiaux, infligeant Attaque *20%/22%/24%/26%/28% de dégâts à un ennemi aléatoire à chaque attaque normale."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "évasion de l'Ombre",
+          "description": "Wu Ming se déplace comme une ombre, esquivant et contrant les ennemis, réduisant les dégâts reçus des attaques normales par son Infanterie de 5%/10%/15%/20%/25% et des compétences de 6%/12%/18%/34%/30%."
+        },
+        {
+          "name": "Monté du Croissant",
+          "description": "Wu Ming partage sa sagesse et ses techniques, augmentant les dégâts infligés de 4/%8%/12%/16%/20% pour toutes les troupes."
+        },
+        {
+          "name": "Résonance élémentaire",
+          "description": "Wu Ming mène tout le monde à une plus grande affinité de leurs techniques de combat, augmentant la compétence de dégâts infligés de 5%/10%/15%/20%/25% pour toutes les troupes."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/wu-ming-2/"
+  },
+  {
+    "id": "xura",
+    "name": "Xura",
+    "rarity": "Légendaire",
+    "role": "Tireur",
+    "generation": "S7",
+    "description": "Entre son masque, ses vêtements et sa langue étrangère, difficile de ne pas voir que Xura vient d’un endroit éloigné de la Toundra actuelle, d’un royaume fort lointain ! Et si seulement un explorateur chevronné pouvait nous indiquer lequel ! Les esprits curieux veulent savoir, mais Xura reste discret sur ses origines. Le petit voyageur est le bienvenu partout. Il a essayé de parler la langue de la Toundra et de surmonter du mieux possible les différences culturelles, apparemment insurmontables entre sa façon de penser et celle des habitants. À cela s’ajoutent son attitude toujours amicale et, surtout, les extraordinaires remèdes à base de plantes grâce auxquels il a guéri de nombreux surviva...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Danse Vitale",
+          "description": "Xura invoque une aide divine en dansant, afin de restaurer aux héros alliés une Santé égale à Attaque*20/40/60/80/100% par seconde tout en réduisant les dégâts qu’ils subissent de 50 % pendant 3 secondes. Xura est immunisé aux contrôles pendant toute la durée de l’invocation."
+        },
+        {
+          "name": "Liaison de Spores",
+          "description": "Xura infecte la cible avec une spore mortelle, lui infligeant Attaque*100/110/120/130/140% de dégâts à chaque fois que la cible attaque. Dure 3s."
+        },
+        {
+          "name": "Fléchette Anesthésiante",
+          "description": "Des fléchettes qui augmentent l’Attaque de Xura de 4/6/8/10/12%, avec 20 % de chances par fléchette d’immobiliser la cible pendant 1 seconde."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Brouillard Fongique",
+          "description": "Xura libère un champignon souterrain qui se multiplie rapidement pour bloquer la vision de l’ennemi, réduisant les dégâts infligés aux Troupes alliées de 4/8/12/16/20%."
+        },
+        {
+          "name": "Flèche Perçante",
+          "description": "Capable de localiser les faiblesses de l'armure ennemie, les Tireurs de Xura infligent 20/40/60/80/100% de dégâts supplémentaires tous les 2 coups et font subir à leur cible 5/10/15/20/25% de dégâts supplémentaires pendant 1 tour."
+        },
+        {
+          "name": "Non-orthodoxe",
+          "description": "Les tactiques peu orthodoxes de Xura sont assez perturbantes, ce qui augmente les dégâts infligés par les Tireurs de 3/6/9/12/15% tout en réduisant les dégâts qu’ils subissent de 2/4/6/8/10%."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/xura-2/"
+  },
+  {
+    "id": "zinman",
+    "name": "Zinman",
+    "rarity": "Légendaire",
+    "role": "Tireur",
+    "generation": "S1",
+    "description": "Zinman était connu comme le plus grand architecte du Château Solaire. Sa compréhension de la science et de l'art de l'architecture est inégalée. Ses conceptions étaient brillantes, sa réputation excellente, mais son apparence... disons que Zinman n'avait pas de temps pour des choses aussi futiles. Si le Grand Froid n’avait pas eu lieu, il aurait sans doute atteint des sommets dans son domaine d'étude. Alors que de nombreux anciens collègues de Zinman se sont installés dans les Villes les plus proches, Zinman a mystérieusement disparu pendant plusieurs années. Lorsqu'il est revenu, il est devenu un membre clé de la puissante Alliance de l'Aube. Sous l'égide de cette alliance, Zinman a dévelop...",
+    "skills": {
+      "exploration": [
+        {
+          "name": "Dispersion de Clous",
+          "description": "Zinman recouvre la cible de clous, chacun infligeant Attaque*75% de dégâts et un Étourdissement de 2s. Contrefort Rapide Zinman travaille bien sous pression, fortifiant sa position en dessous de 50 % de Santé avec un boost de +150%de Défense. Robuste Le calme énergique de Zinman lui confère un boost de +30% en Vitesse d’Attaque."
+        },
+        {
+          "name": "Contrefort Rapide",
+          "description": "Zinman travaille bien sous pression, fortifiant sa position en dessous de 50 % de Santé avec un boost de +150%de Défense."
+        },
+        {
+          "name": "Robuste",
+          "description": "Le calme énergique de Zinman lui confère un boost de +30% en Vitesse d’Attaque."
+        }
+      ],
+      "expedition": [
+        {
+          "name": "Implacable",
+          "description": "Zinman, le maître constructeur, comprend ce qui est nécessaire pour une ligne défensive solide, augmentant la Défense de 10% et la Santé de 10% pour toutes les troupes."
+        },
+        {
+          "name": "Bâtisseur",
+          "description": "En contrôlant le déroulement des constructions, Zinman réduit la consommation des ressources (Viande, Bois, Charbon, Fer) de 15% tout en augmentant la Vitesse d'Amélioration des Bâtiments de 15%."
+        },
+        {
+          "name": "Combattant de Position",
+          "description": "Zinman manipule habilement le champ de bataille, augmentant la létalité de 25% pour toutes les troupes."
+        }
+      ]
+    },
+    "image": "",
+    "sourceUrl": "https://www.whiteoutsurvival.wiki/fr/heroes/zinman-2/"
+  }
+]
